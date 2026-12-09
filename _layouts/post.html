@@ -1,0 +1,4 @@
+---
+layout: default
+---
+<article class="reading"><p class="eyebrow">{{ page.category | escape }} · {{ page.date | date: '%d/%m/%Y' }} · {{ content | strip_html | number_of_words | divided_by: 200.0 | ceil }} min de leitura</p><h1>{{ page.title | escape }}</h1><p class="lead">{{ page.description | escape }}</p>{{ content }}<div class="tags">{% for tag in page.tags %}<span>{{ tag | escape }}</span>{% endfor %}</div></article><section class="reading related"><h2>Continue lendo</h2>{% assign others = site.posts | where_exp: 'post', 'post.url != page.url' %}{% for post in others limit:3 %}<p><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></p>{% endfor %}<a href="{{ '/' | relative_url }}">← Todas as publicações</a></section>

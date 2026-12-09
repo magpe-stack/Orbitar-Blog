@@ -1,2 +1,17 @@
-# Orbitar-Blog
-Blog do gerenciador de hábitos e tarefas Orbitar
+# Orbitar Blog — v0.1.0
+Blog do gerenciador de hábitos e tarefas Orbitar.
+
+## Publicação
+Extraia o ZIP e copie seu conteúdo (inclusive pastas iniciadas por `_`) para a raiz do clone existente Orbitar-Blog. Preserve a pasta `.git` e eventual LICENSE existente. Faça commit e push pelo GitHub Desktop. Em Settings > Pages, use Deploy from a branch, main, /(root). O GitHub Pages gera o site com Jekyll. Não publique somente o ZIP.
+
+## Artigos
+Crie arquivos Markdown em `_posts/AAAA-MM-DD-slug.md`, seguindo o cabeçalho dos exemplos. Os cinco artigos iniciais são datados de 09/12/2026. A página inicial e as categorias são geradas automaticamente. O tutorial usa como referência o aplicativo v1.2.15.
+
+## Identidade
+Oito paletas e modo claro/escuro, persistidos localmente em chave própria do blog. Sem bibliotecas externas no cliente, anúncios ou rastreamento próprio. O blog não altera dados do aplicativo.
+
+## Verificação
+`node --check assets/theme.js` verifica a sintaxe do JavaScript. Para testar localmente com Jekyll instalado, execute `jekyll serve --baseurl ''`. A compilação Jekyll e o teste visual em navegador ainda precisam ser confirmados após a publicação.
+
+Aplicativo: https://magpe-stack.github.io/Orbitar/
+Blog: https://magpe-stack.github.io/Orbitar-Blog/

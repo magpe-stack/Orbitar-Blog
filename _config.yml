@@ -1,0 +1,9 @@
+title: Orbitar | Blog
+description: Reflexões sobre tempo, hábitos e organização pessoal.
+url: https://magpe-stack.github.io
+baseurl: /Orbitar-Blog
+lang: pt-BR
+timezone: America/Sao_Paulo
+markdown: kramdown
+permalink: /artigos/:slug/
+exclude: [README.md, CHANGELOG.md]

@@ -1,0 +1,6 @@
+---
+layout: default
+title: Categorias
+permalink: /categorias/
+---
+<h1>Categorias</h1>{% for category in site.categories %}<section><h2>{{ category[0] | escape }}</h2>{% for post in category[1] %}<p><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></p>{% endfor %}</section>{% endfor %}
