@@ -8,7 +8,7 @@ tags: [orbitar, calculadora, datacalc, planejamento, datas]
 featured: false
 ---
 
-![Calculadora e Datacalc]({{ '/assets/images/v156/capa.svg' | relative_url }})
+<figure class="editorial-figure" role="img" aria-label="Calculadora e Datacalc">{% include illustrations/v156/capa.svg %}</figure>
 
 Organizar a vida envolve mais do que registrar compromissos. Frequentemente precisamos fazer pequenas contas, descobrir quando termina um período, comparar datas ou transformar um prazo em uma tarefa. Desde a publicação sobre a versão 1.3.9, o Orbitar passou a reunir duas ferramentas destinadas a essas necessidades: a Calculadora e a Datacalc.
 
@@ -16,7 +16,7 @@ Organizar a vida envolve mais do que registrar compromissos. Frequentemente prec
 
 A série 1.4 introduziu uma calculadora convencional no menu Ferramentas. A janela flutuante permite realizar operações aritméticas sem abandonar a atividade em andamento. Além das quatro operações básicas, há porcentagem, raiz quadrada, quadrado, inverso e controles de memória.
 
-![Operações e histórico]({{ '/assets/images/v156/calculadora.svg' | relative_url }})
+<figure class="editorial-figure" role="img" aria-label="Operações e histórico">{% include illustrations/v156/calculadora.svg %}</figure>
 
 O histórico permite recuperar resultados anteriores. A memória e as preferências de geometria ficam armazenadas no navegador. O teclado também pode ser utilizado quando a calculadora está em foco. A partir da versão 1.4.3, o histórico passou a ser paginado, com uma apresentação lateral quando há espaço ou uma apresentação alternativa ao teclado. A intenção é evitar barras de rolagem dentro de uma ferramenta que precisa permanecer compacta.
 
@@ -24,7 +24,7 @@ O histórico permite recuperar resultados anteriores. A memória e as preferênc
 
 A série 1.5 trouxe uma ferramenta especializada em datas. Uma questão de usabilidade orientou sua construção: como informar o nascimento de alguém em 1939 sem navegar por centenas de meses? A resposta é oferecer digitação direta, com um calendário opcional que permite editar o ano.
 
-![Entrada direta de datas e deslocamento]({{ '/assets/images/v156/datas.svg' | relative_url }})
+<figure class="editorial-figure" role="img" aria-label="Entrada direta de datas e deslocamento">{% include illustrations/v156/datas.svg %}</figure>
 
 O motor usa datas civis no calendário gregoriano, de 0001 a 9999, inclusive para períodos anteriores à adoção histórica desse calendário. Isso evita que diferenças de fuso horário alterem a contagem de dias. Datas inexistentes são rejeitadas, e o deslocamento de meses respeita a duração real de cada mês. Por exemplo, adicionar um mês a 31 de janeiro de 2024 resulta em 29 de fevereiro de 2024.
 
@@ -40,7 +40,7 @@ Consultar data apresenta o dia da semana, a posição no ano, a semana ISO e seu
 
 ## Dias úteis não são iguais para todos
 
-![Jornada e prazo]({{ '/assets/images/v156/trabalho.svg' | relative_url }})
+<figure class="editorial-figure" role="img" aria-label="Jornada e prazo">{% include illustrations/v156/trabalho.svg %}</figure>
 
 A sexta modalidade permite contar, adicionar e subtrair dias úteis. Em vez de impor uma jornada de segunda a sexta-feira, o Orbitar permite selecionar os dias da semana que compõem a rotina de trabalho. Feriados são cadastrados manualmente, por data e abrangência. Datas duplicadas não são descontadas duas vezes; pontos facultativos não são descontados. Não há sincronização automática com calendários oficiais nem garantia de validade de prazos jurídicos.
 
@@ -48,7 +48,7 @@ A sexta modalidade permite contar, adicionar e subtrair dias úteis. Em vez de i
 
 A Datacalc possui histórico local de até cinquenta registros, organizado em páginas. O botão Registrar permite escolher quais cálculos guardar, em vez de gravar cada mudança de campo. É possível recuperar ou excluir registros e desativar o histórico. A cópia simples transfere o resultado; a cópia detalhada, introduzida na revisão 1.5.6, inclui os parâmetros apresentados pela ferramenta.
 
-![Integração com Fazer e Agendar]({{ '/assets/images/v156/integracao.svg' | relative_url }})
+<figure class="editorial-figure" role="img" aria-label="Integração com Fazer e Agendar">{% include illustrations/v156/integracao.svg %}</figure>
 
 Quando o resultado representa uma data, os atalhos Fazer e Agendar encaminham essa informação aos formulários correspondentes. Por exemplo, noventa dias depois de 9 de dezembro de 2026 é 9 de março de 2027. Essa data pode ser usada em um compromisso ou tarefa, sem redigitá-la. O registro só é criado após a confirmação do usuário.
 

@@ -1,4 +1,4 @@
-# Orbitar Blog — v0.1.0
+# Orbitar Blog — v0.1.2
 Blog do gerenciador de hábitos e tarefas Orbitar.
 
 ## Publicação
@@ -18,3 +18,9 @@ Blog: https://magpe-stack.github.io/Orbitar-Blog/
 
 ## v0.1.1
 Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por data decrescente. Publique o conteúdo do ZIP na raiz do repositório (index.html, _config.yml e _posts), não em uma subpasta. Confira Settings > Pages e o resultado do workflow de publicação.
+
+## v0.1.2 — Revisão visual
+- Coluna de leitura uniforme e imagens responsivas.
+- Dez ilustrações SVG incorporadas via includes Jekyll, adaptadas à paleta e ao modo claro/escuro.
+- Cores semânticas das sete ações preservadas.
+- Dez artigos existentes preservados; nenhuma nova publicação.

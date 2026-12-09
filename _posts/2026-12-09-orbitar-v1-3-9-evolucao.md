@@ -8,7 +8,7 @@ tags: [orbitar, navegação, interface, atualizações, aparência]
 featured: false
 ---
 
-![Ilustração editorial do Orbitar 1.3.9]({{ '/assets/images/v139/capa.svg' | relative_url }})
+<figure class="editorial-figure" role="img" aria-label="Ilustração editorial do Orbitar 1.3.9">{% include illustrations/v139/capa.svg %}</figure>
 
 Uma ferramenta de organização pessoal não precisa exigir atenção constante à própria interface. Seu papel é oferecer um ambiente em que possamos compreender nossos compromissos, reconhecer nossos hábitos e acompanhar nossa trajetória. É com essa perspectiva que o Orbitar chega à versão 1.3.9.
 
@@ -18,7 +18,7 @@ Desde a última publicação, dedicada aos atalhos do menu Arquivo na versão 1.
 
 A esfera central do navegador orbital deixa de ser apenas uma referência visual. A partir da versão 1.3.3, ela pode representar a cor de uma etiqueta selecionada ou de uma das sete ações operacionais: Fazer, Habituar, Focar, Agendar, Lançar, Capturar e Avaliar.
 
-![Diagrama das sete cores de ações]({{ '/assets/images/v139/cores.svg' | relative_url }})
+<figure class="editorial-figure" role="img" aria-label="Diagrama das sete cores de ações">{% include illustrations/v139/cores.svg %}</figure>
 
 *Ilustração conceitual das cores e da prioridade dos filtros.*
 
@@ -42,7 +42,7 @@ As versões 1.3.3, 1.3.4 e 1.3.5 introduziram um mecanismo de verificação e in
 
 Na versão 1.3.6, essa experiência foi reorganizada em uma única janela. O menu Sistema apresenta somente a opção Verificar. Ao acioná-la, o aplicativo informa a versão atual e consulta a existência de uma atualização. Quando uma nova versão está preparada, a janela apresenta o botão Atualizar. Se não houver novidades, informa essa condição; uma falha de conexão ou preparação não deve ser confundida com a ausência de atualizações.
 
-![Esquema da janela de atualização]({{ '/assets/images/v139/atualizar.svg' | relative_url }})
+<figure class="editorial-figure" role="img" aria-label="Esquema da janela de atualização">{% include illustrations/v139/atualizar.svg %}</figure>
 
 *Representação ilustrativa da janela quando existe uma atualização preparada; não indica que uma versão posterior à 1.3.9 esteja publicada.*
 
@@ -56,7 +56,7 @@ Personalizar a interface deve ser uma tarefa simples. A janela Aparência foi re
 
 O antigo ajuste de ampliação da gradação foi removido da interface. Em seu lugar, o aplicativo utiliza uma intensidade fixa para bordas e realces. As oito paletas permanecem disponíveis, assim como os modos claro e escuro.
 
-![Ilustração da janela Aparência]({{ '/assets/images/v139/aparencia.svg' | relative_url }})
+<figure class="editorial-figure" role="img" aria-label="Ilustração da janela Aparência">{% include illustrations/v139/aparencia.svg %}</figure>
 
 *Esquema da organização dos controles, com o interruptor alinhado ao texto.*
 
@@ -68,7 +68,7 @@ As duas últimas versões deste ciclo trataram de detalhes estruturais que influ
 
 Na 1.3.9, foi removido o limite de largura de 1.200 pixels da área de trabalho e suas margens externas automáticas. O objetivo é eliminar a faixa inutilizada que aparecia além da barra de rolagem em telas mais largas, preservando o espaçamento interno dos painéis.
 
-![Esquema da estrutura da interface]({{ '/assets/images/v139/layout.svg' | relative_url }})
+<figure class="editorial-figure" role="img" aria-label="Esquema da estrutura da interface">{% include illustrations/v139/layout.svg %}</figure>
 
 *Representação esquemática do cabeçalho, da área de trabalho e do navegador orbital acoplado.*
 
