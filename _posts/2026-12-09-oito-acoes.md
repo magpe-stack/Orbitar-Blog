@@ -1,5 +1,6 @@
 ---
 layout: post
+date: 2026-12-09 08:03:00 -0300
 title: "As oito ações do Orbitar"
 description: "Conheça a metodologia e os módulos disponíveis na versão 1.2.15."
 category: "Tutoriais"

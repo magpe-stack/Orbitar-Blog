@@ -1,5 +1,6 @@
 ---
 layout: post
+date: 2026-12-09 08:02:00 -0300
 title: "Orbitando nossos objetivos"
 description: "A diferença entre chegar a um destino e sustentar uma trajetória."
 category: "Filosofia orbital"

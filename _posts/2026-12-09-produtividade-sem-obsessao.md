@@ -1,5 +1,6 @@
 ---
 layout: post
+date: 2026-12-09 08:04:00 -0300
 title: "Produtividade sem obsessão"
 description: "Organização pessoal com equilíbrio, limites e espaço para descanso."
 category: "Produtividade"

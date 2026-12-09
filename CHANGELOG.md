@@ -14,3 +14,11 @@ Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por 
 - Dez ilustrações SVG incorporadas via includes Jekyll, adaptadas à paleta e ao modo claro/escuro.
 - Cores semânticas das sete ações preservadas.
 - Dez artigos existentes preservados; nenhuma nova publicação.
+
+## v0.1.3 — Correção da publicação
+- Publicação imediata dos artigos versionados, inclusive quando o horário editorial é posterior à compilação (`future: true`). Não use datas futuras para agendamento nesta configuração.
+- Horários explícitos nos cinco artigos inaugurais, mantendo o dia original.
+- Destaque da página inicial acompanha o artigo mais recente; miniatura do Mapear no destaque da v1.6.6.
+- Versão do rodapé centralizada em `_config.yml`.
+- Pacote cumulativo com 11 artigos e 15 ilustrações incorporadas.
+- Após o push, confira Actions e Settings > Pages (main, /(root)); abra o blog com Ctrl+F5.

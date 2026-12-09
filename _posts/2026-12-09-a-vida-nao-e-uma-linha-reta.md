@@ -1,5 +1,6 @@
 ---
 layout: post
+date: 2026-12-09 08:00:00 -0300
 title: "A vida não é uma linha reta"
 description: "Uma nova maneira de compreender o tempo e nossa trajetória em torno do que importa."
 category: "Filosofia orbital"

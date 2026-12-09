@@ -1,5 +1,6 @@
 ---
 layout: post
+date: 2026-12-09 08:01:00 -0300
 title: "O tempo como espaço de navegação"
 description: "Passado, presente e futuro como referências para escolhas conscientes."
 category: "Filosofia orbital"
