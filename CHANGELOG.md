@@ -5,3 +5,6 @@
 - Cinco artigos inaugurais em Markdown.
 - Documentação de publicação.
 - Pesquisa, RSS e índice de artigos longos reservados para etapas posteriores.
+
+## v0.1.1
+Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por data decrescente. Publique o conteúdo do ZIP na raiz do repositório (index.html, _config.yml e _posts), não em uma subpasta. Confira Settings > Pages e o resultado do workflow de publicação.

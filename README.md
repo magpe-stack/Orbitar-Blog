@@ -15,3 +15,6 @@ Oito paletas e modo claro/escuro, persistidos localmente em chave própria do bl
 
 Aplicativo: https://magpe-stack.github.io/Orbitar/
 Blog: https://magpe-stack.github.io/Orbitar-Blog/
+
+## v0.1.1
+Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por data decrescente. Publique o conteúdo do ZIP na raiz do repositório (index.html, _config.yml e _posts), não em uma subpasta. Confira Settings > Pages e o resultado do workflow de publicação.
