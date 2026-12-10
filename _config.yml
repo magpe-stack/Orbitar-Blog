@@ -9,4 +9,4 @@ permalink: /artigos/:slug/
 exclude: [README.md, CHANGELOG.md]
 
 future: true
-blog_version: "0.1.4"
+blog_version: "0.1.5"
