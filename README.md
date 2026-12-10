@@ -1,4 +1,4 @@
-# Orbitar Blog — v0.1.3
+# Orbitar Blog — v0.1.4
 Blog do gerenciador de hábitos e tarefas Orbitar.
 
 ## Publicação
@@ -32,3 +32,7 @@ Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por 
 - Versão do rodapé centralizada em `_config.yml`.
 - Pacote cumulativo com 11 artigos e 15 ilustrações incorporadas.
 - Após o push, confira Actions e Settings > Pages (main, /(root)); abra o blog com Ctrl+F5.
+
+## v0.1.4 — Sete ferramentas
+- Artigo sobre Orbitar v1.6.7–v1.11.13, sete ilustrações SVG originais e destaque na página inicial.
+- Onze artigos anteriores preservados.
