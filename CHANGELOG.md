@@ -30,3 +30,7 @@ Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por 
 ## v0.1.5 — Autoconhecimento e NetReviews
 - Dois artigos sobre as séries 1.12–1.14.2, seis ilustrações SVG originais e destaque atualizado.
 - Doze artigos anteriores preservados.
+
+## v0.1.6 — Personalização
+- Quatro artigos sobre Orbitar v1.15.1–v1.15.13 e oito ilustrações SVG originais.
+- 14 artigos anteriores preservados; destaque atualizado.
