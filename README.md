@@ -1,4 +1,4 @@
-# Orbitar Blog — v0.1.6
+# Orbitar Blog — v0.1.8
 Blog do gerenciador de hábitos e tarefas Orbitar.
 
 ## Publicação
@@ -51,3 +51,9 @@ Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por 
 - Destaque automático com imagem do artigo mais recente.
 - Preservados os 18 artigos anteriores.
 - Validação estrutural local; compilação Jekyll e publicação remota pendentes.
+
+## v0.1.8 — 2026-12-14
+- Dez artigos sobre Orbitar v1.18.45–v1.19.38; 38 publicações no total.
+- Seis diagramas do manual, duas novas ilustrações SVG e duas imagens editoriais reutilizadas.
+- Preservação dos 28 artigos anteriores.
+- Compilação Jekyll e publicação remota pendentes.
