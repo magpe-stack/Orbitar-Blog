@@ -34,3 +34,10 @@ Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por 
 ## v0.1.6 — Personalização
 - Quatro artigos sobre Orbitar v1.15.1–v1.15.13 e oito ilustrações SVG originais.
 - 14 artigos anteriores preservados; destaque atualizado.
+
+## v0.1.7 — 2026-12-14
+- Dez artigos sobre Orbitar v1.16–v1.18.44; 28 publicações no total.
+- Oito ilustrações vetoriais editoriais e quatro imagens do acervo original.
+- Destaque automático com imagem do artigo mais recente.
+- Preservados os 18 artigos anteriores.
+- Validação estrutural local; compilação Jekyll e publicação remota pendentes.
