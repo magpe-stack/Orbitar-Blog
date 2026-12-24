@@ -41,3 +41,10 @@ Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por 
 - Destaque automático com imagem do artigo mais recente.
 - Preservados os 18 artigos anteriores.
 - Validação estrutural local; compilação Jekyll e publicação remota pendentes.
+
+## v0.1.9 — 2026-12-24
+- Vinte artigos inéditos sobre as novidades de Orbitar v1.19.39–v1.19.71; 58 publicações no total.
+- 20 imagens do acervo original do Orbitar, 17 infográficos explicativos e oito capturas reais da FAQ pública.
+- Imagens ampliáveis nos novos artigos e miniaturas das publicações com capa na página inicial.
+- Preservados os 38 artigos anteriores, os temas e a estrutura de publicação.
+- Validação estrutural local de arquivos, imagens, metadados e caminhos; compilação Jekyll e publicação remota pendentes.

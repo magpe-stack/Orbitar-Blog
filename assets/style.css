@@ -11,3 +11,10 @@
 
 .editorial-figure img { display:block; max-width:100%; height:auto; margin:0 auto 1rem; border-radius:12px; }
 .hero-preview img { width:100%; object-fit:contain; }
+
+/* v0.1.9: capas na listagem e figuras ampliáveis. */
+.article-thumb{display:block;overflow:hidden;border-radius:8px;background:var(--art-bg);margin-bottom:14px}
+.article-thumb img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+.editorial-figure a{display:block}
+.editorial-figure a img{margin:0 auto}
+.editorial-figure a:focus-visible{outline-offset:-4px}
