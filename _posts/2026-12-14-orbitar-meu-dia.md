@@ -9,9 +9,8 @@ image: /assets/images/v017/day.svg
 image_alt: "Uma página reúne atividades, eventos, duração e total consolidado."
 image_width: 900
 image_height: 480
+image_caption: "Ilustração editorial conceitual; não é captura de tela."
 ---
-
-<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/day.svg' | relative_url }}" alt="Uma página reúne atividades, eventos, duração e total consolidado." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 A antiga janela Histórico deu lugar a Meu Dia, primeira opção do menu Dados. A mudança transforma uma consulta breve em um espaço dedicado à reconstrução da jornada diária. Indicadores foi posteriormente integrado à mesma página, reduzindo a duplicação de informações.
 

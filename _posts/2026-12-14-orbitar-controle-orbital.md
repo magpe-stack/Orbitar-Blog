@@ -9,9 +9,8 @@ image: /assets/images/v017/traffic.svg
 image_alt: "Cartões clicáveis, semáforo de estados e acesso às atividades."
 image_width: 900
 image_height: 480
+image_caption: "Ilustração editorial conceitual; não é captura de tela."
 ---
-
-<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/traffic.svg' | relative_url }}" alt="Cartões clicáveis, semáforo de estados e acesso às atividades." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 A representação orbital deixou de ser apenas uma forma de consultar o passado e o futuro. Nas versões 1.18.29 a 1.18.44, os cartões passaram a funcionar como atalhos para os controles das atividades. A intenção é reduzir a distância entre observar uma tarefa e agir sobre ela.
 

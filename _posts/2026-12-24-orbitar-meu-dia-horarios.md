@@ -9,9 +9,8 @@ image: /assets/images/v019/13-meu-dia-horarios.png
 image_alt: "Tempo fragmentado, pôster da sala Tempo"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/13-meu-dia-horarios.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/13-meu-dia-horarios.png' | relative_url }}" alt="Tempo fragmentado, pôster da sala Tempo" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Uma lista de atividades concluídas informa o que ocorreu. Uma lista cronológica acrescenta outra dimensão: quando ocorreu. Essa informação permite compreender sequências, identificar o contexto de determinadas tarefas e perceber como o dia se desenvolveu. No Orbitar, Dados → Meu Dia já reunia registros e totais de tempo, mas algumas ações sem cronômetro apareciam sem horário.
 
@@ -23,7 +22,7 @@ A v1.19.54 melhorou o registro de marcações. Concluir uma tarefa sem duração
 
 Se alguém concluiu uma tarefa às 10h15 sem ter anotado quando começou, o relatório pode apresentar 10h15 como o horário da conclusão, sem adicionar minutos ao total. Quando uma atividade foi cronometrada, o horário de início e o intervalo real são utilizados no registro temporal. A v1.19.71 adota a mesma distinção para presença confirmada em Agendar sem duração.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/meu-dia.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/meu-dia.png' | relative_url }}" alt="Linha cronológica do exemplo com marcações pontuais e intervalos de 25 e 20 minutos" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/meu-dia.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/meu-dia.png' | relative_url }}" alt="Linha cronológica do exemplo com marcações pontuais e intervalos de 25 e 20 minutos" loading="lazy" width="1680" height="910"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 ## Um exemplo de registro diário
 

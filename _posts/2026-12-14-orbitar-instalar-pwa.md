@@ -9,9 +9,8 @@ image: /assets/images/v018/pwa.svg
 image_alt: "O novo botão Instalar e as possibilidades de uma PWA."
 image_width: 960
 image_height: 540
+image_caption: "Ilustração editorial conceitual; não é captura de tela."
 ---
-
-<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v018/pwa.svg' | relative_url }}" alt="O novo botão Instalar e as possibilidades de uma PWA." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 Abrir o navegador, localizar uma aba e encontrar um aplicativo entre várias páginas pode parecer uma pequena tarefa. Repetida diariamente, ela se torna um atrito. A versão 1.19.38 acrescentou ao menu Sistema a opção Instalar, oferecendo um caminho direto para a instalação do Orbitar como aplicativo web progressivo.
 

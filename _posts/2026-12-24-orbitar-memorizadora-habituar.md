@@ -9,9 +9,8 @@ image: /assets/images/v019/15-memorizadora-habituar.png
 image_alt: "Árvore do conhecimento, obra da Galeria"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/15-memorizadora-habituar.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/15-memorizadora-habituar.png' | relative_url }}" alt="Árvore do conhecimento, obra da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Memorizar não é simplesmente acumular cartões. O benefício da Memorizadora aparece quando ela é usada para recuperar informações da memória, reconhecer lacunas e revisitar aquilo que ainda precisa de prática. No entanto, criar um baralho de palavras e manter um hábito de estudo à parte nem sempre é conveniente: toda sessão pode exigir encontrar manualmente a atividade correspondente.
 
@@ -31,7 +30,7 @@ Um baralho de inglês pode estar ligado ao hábito “Revisar vocabulário”. O
 4. Confirme a escolha. Faça sua sessão de estudo normalmente: tente lembrar a resposta antes de clicar em Mostrar resposta.
 5. Ao preparar Focar ou Lançar estudo, confira o hábito preselecionado e registre apenas o que efetivamente ocorreu.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/memo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/memo.png' | relative_url }}" alt="Fluxo de integração entre baralho, vínculo com hábito, prática e registro confirmado" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/memo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/memo.png' | relative_url }}" alt="Fluxo de integração entre baralho, vínculo com hábito, prática e registro confirmado" loading="lazy" width="1680" height="840"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 ## Uma sessão de exemplo
 

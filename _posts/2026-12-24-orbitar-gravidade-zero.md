@@ -9,9 +9,8 @@ image: /assets/images/v019/19-gravidade-zero.png
 image_alt: "Planeta anelado, do acervo cósmico do Orbitar"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/19-gravidade-zero.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/19-gravidade-zero.png' | relative_url }}" alt="Planeta anelado, do acervo cósmico do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Uma lista organiza pelo princípio da sequência: um item depois de outro. Essa estrutura é eficiente para leitura, mas pode tornar difícil enxergar muitas pendências sem rolar a página. E se fosse possível representar cada atividade como um pequeno corpo que ocupa uma região do espaço? A proposta Gravidade Zero surgiu como uma maneira visual de consultar as ações, sem substituir suas fichas.
 
@@ -21,7 +20,7 @@ Depois de protótipos entre as versões 1.19.65 e 1.19.69, a v1.19.70 consolidou
 
 A posição não é escolhida aleatoriamente. O centro recebe atividades atrasadas ou urgentes. A órbita intermediária recebe atividades em execução, pausadas, em descanso, em destaque ou que possuem vencimento para hoje ou amanhã. A órbita externa reúne as outras ações ainda não concluídas, como tarefas sem prazo próximo e ideias inativas. Estados inativos permanecem na região externa. As concluídas são excluídas da experiência.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/gravidade.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/gravidade.png' | relative_url }}" alt="Diagrama orbital com centro urgente, órbita intermediária e órbita externa; cores representam o status" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/gravidade.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/gravidade.png' | relative_url }}" alt="Diagrama orbital com centro urgente, órbita intermediária e órbita externa; cores representam o status" loading="lazy" width="1680" height="1050"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 Essa disposição permite perceber de forma espacial o que merece atenção, mas não substitui o julgamento pessoal. Um item urgente pode exigir uma ação concreta, enquanto uma atividade em andamento talvez precise apenas ser concluída. A cor da bolinha indica o **estado** real da ação, conforme o semáforo existente: não necessariamente o grau de urgência. A região e a cor comunicam dimensões distintas.
 
@@ -33,7 +32,7 @@ Essa disposição permite perceber de forma espacial o que merece atenção, mas
 4. Ajuste **Velocidade** de 0% a 100%. O padrão inicial é 5% quando ainda não há preferência salva. Pausar interrompe o movimento de todas as órbitas; passar o ponteiro sobre uma bolinha interrompe temporariamente sua trajetória.
 5. Clique em Voltar ou pressione Esc para retornar à lista.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/gravidade-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/gravidade-faq.jpg' | relative_url }}" alt="FAQ pública sobre os controles de Gravidade Zero" loading="lazy"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/gravidade-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/gravidade-faq.jpg' | relative_url }}" alt="FAQ pública sobre os controles de Gravidade Zero" loading="lazy" width="983" height="312"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
 
 ## Todas em uma página
 

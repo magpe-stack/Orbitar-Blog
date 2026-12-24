@@ -3,4 +3,16 @@ layout: default
 title: Categorias
 permalink: /categorias/
 ---
-<h1>Categorias</h1>{% for category in site.categories %}<section><h2>{{ category[0] | escape }}</h2>{% for post in category[1] %}<p><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></p>{% endfor %}</section>{% endfor %}
+<h1>Categorias</h1>
+{% assign categories = site.categories | sort %}
+{% for category in categories %}
+<section class="category-section">
+  <h2>{{ category[0] | escape }}</h2>
+  {% assign category_posts = category[1] | sort: "date" | reverse %}
+  <div class="articles">
+    {% for post in category_posts %}
+      {% include post-card.html post=post %}
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}

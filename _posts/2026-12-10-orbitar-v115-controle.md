@@ -6,9 +6,12 @@ category: Novidades
 description: Notificações, backups e acessibilidade passam a oferecer controles mais explícitos ao usuário.
 tags: [orbitar, privacidade, armazenamento, notificações, acessibilidade]
 featured: true
+image_include: "illustrations/v115/controle-1.svg"
+image_width: 740
+image_height: 360
+image_alt: "Ilustração conceitual: Lembretes"
+image_caption: "A autonomia dos dados: lembretes, armazenamento e privacidade — ilustração conceitual, não captura de tela."
 ---
-
-<figure class="editorial-figure">{% include illustrations/v115/controle-1.svg %}<figcaption>A autonomia dos dados: lembretes, armazenamento e privacidade — ilustração conceitual, não captura de tela.</figcaption></figure>
 
 Organizar a vida envolve informações que podem ser íntimas: compromissos, projetos, avaliações e planos. Uma ferramenta pessoal precisa oferecer não apenas meios de registrar essas informações, mas também escolhas sobre quando elas aparecem e como são transportadas.
 
@@ -20,7 +23,7 @@ Um aviso interno pertence ao ambiente do aplicativo; uma notificação do sistem
 
 ## Guardar não é sincronizar
 
-<figure class="editorial-figure">{% include illustrations/v115/controle-2.svg %}<figcaption>Proteção e transporte dos dados — ilustração conceitual, não captura de tela.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v115/controle-2.svg %}<figcaption>Proteção e transporte dos dados — ilustração conceitual, não captura de tela.</figcaption></figure>
 
 Na v1.15.7, Armazenamento permite escolher pasta ou downloads como destino do backup, consultar o uso local e a capacidade estimada pelo navegador e exportar o JSON geral. A estimativa pode abranger outros dados da mesma origem. A preferência de destino acompanha o arquivo, mas a autorização de acesso e a localização física da pasta não.
 

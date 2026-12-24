@@ -9,9 +9,8 @@ image: /assets/images/v019/17-lembretes-diarios.png
 image_alt: "Primeiro passo, pôster da Galeria"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/17-lembretes-diarios.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/17-lembretes-diarios.png' | relative_url }}" alt="Primeiro passo, pôster da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Planejar o dia não garante que uma tarefa será lembrada na hora certa. A pessoa pode estar consultando um relatório, utilizando uma ferramenta ou em outra área da aplicação. Um aviso discreto pode ajudá-la a perceber que existe uma atividade pendente, sem interromper a tarefa atual com uma janela modal.
 
@@ -27,7 +26,7 @@ A seleção não é uma previsão inteligente do que você deveria fazer. Ela de
 
 O painel apresenta o tipo de ação, o nome ou título quando a configuração de privacidade permite e os botões **Anterior**, **Próximo** e **Ir para**. Se houver vários avisos, navegue entre eles. Ir para abre a área ou a ficha correspondente, permitindo analisar o contexto. Ele não aciona o cronômetro e não registra uma realização.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/lembretes.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/lembretes.png' | relative_url }}" alt="Exemplo conceitual de lembrete discreto no canto inferior direito com navegação e Ir para" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/lembretes.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/lembretes.png' | relative_url }}" alt="Exemplo conceitual de lembrete discreto no canto inferior direito com navegação e Ir para" loading="lazy" width="1680" height="840"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 O botão × recolhe a caixa; o controle **Lembretes (n)** no rodapé permite reabri-la. O sistema calcula as ocorrências enquanto o aplicativo está aberto e evita repetir a mesma apresentação da ocorrência dentro da sessão, sem impedir que novas pendências sejam percebidas.
 

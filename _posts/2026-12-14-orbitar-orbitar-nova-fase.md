@@ -9,9 +9,8 @@ image: /assets/images/v017/galeria.webp
 image_alt: "Uma visão da evolução recente e dos benefícios de um sistema integrado."
 image_width: 600
 image_height: 800
+image_caption: "Imagem do acervo visual do Orbitar."
 ---
-
-<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/galeria.webp' | relative_url }}" alt="Uma visão da evolução recente e dos benefícios de um sistema integrado." loading="lazy"><figcaption>Imagem do acervo visual do Orbitar.</figcaption></figure>
 
 O Orbitar nasceu como uma proposta de organizar atividades em torno do tempo. A evolução recente, da série 1.18.45 até a 1.19.38, amplia essa proposta com refinamentos de concentração, documentação, assistência e acesso. O objetivo não é fazer o usuário preencher mais campos, mas oferecer caminhos para transformar registros em decisões.
 

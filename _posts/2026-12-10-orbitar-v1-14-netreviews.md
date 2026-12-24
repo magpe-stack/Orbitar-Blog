@@ -6,9 +6,12 @@ category: Novidades
 description: A série 1.14 integra o monitoramento da conexão ao ambiente de trabalho e torna a personalização visual mais imediata.
 tags: [orbitar, netreviews, internet, temas, interface]
 featured: true
+image_include: "illustrations/v114/capa.svg"
+image_width: 740
+image_height: 360
+image_alt: "Rede de destinos conectados"
+image_caption: "Uma rede de destinos conectados ao mesmo ambiente de trabalho."
 ---
-
-<figure class="editorial-figure">{% include illustrations/v114/capa.svg %}<figcaption>Uma rede de destinos conectados ao mesmo ambiente de trabalho.</figcaption></figure>
 
 Uma conexão instável pode interromper uma reunião, atrasar uma pesquisa ou dificultar a comunicação. Nem sempre é fácil perceber se uma demora é um episódio isolado ou parte de um padrão. A série 1.14 do Orbitar integra o NetReviews para tornar essa dimensão do cotidiano digital mais visível.
 
@@ -22,7 +25,7 @@ O monitor percorre doze destinos, incluindo Cloudflare, Google, Wikipedia, GitHu
 
 ## O que os números realmente dizem
 
-<figure class="editorial-figure">{% include illustrations/v114/grafico.svg %}<figcaption>Gráfico ilustrativo com dados fictícios: barras de latência e linha da nota, em escalas distintas.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v114/grafico.svg %}<figcaption>Gráfico ilustrativo com dados fictícios: barras de latência e linha da nota, em escalas distintas.</figcaption></figure>
 
 A nota sintetiza a qualidade observada das respostas. A latência representa o tempo de resposta das requisições HTTP; o jitter indica a variação dos tempos, e a perda representa a proporção de medições malsucedidas na janela considerada. A média diária oferece outra perspectiva sobre a experiência registrada.
 
@@ -38,7 +41,7 @@ A mudança é semântica além de visual: a ferramenta deixa de apresentar contr
 
 ## A aparência como escolha cotidiana
 
-<figure class="editorial-figure">{% include illustrations/v114/temas.svg %}<figcaption>As oito paletas do Orbitar em uma roda de cores. Ilustração, não captura de tela.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v114/temas.svg %}<figcaption>As oito paletas do Orbitar em uma roda de cores. Ilustração, não captura de tela.</figcaption></figure>
 
 A versão 1.14.2 acrescenta um botão de paleta à barra superior, ao lado do controle de modo claro e escuro. Cada clique avança para o próximo tema: Original, Terracora, Pistashe, Jade, Celeste, Safira, Lavanda e Grená. Após o último, o ciclo retorna ao primeiro.
 

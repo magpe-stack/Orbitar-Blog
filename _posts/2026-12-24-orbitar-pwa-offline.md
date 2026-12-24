@@ -9,9 +9,8 @@ image: /assets/images/v019/10-pwa-offline.png
 image_alt: "Mundo glacial, pôster da Galeria"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/10-pwa-offline.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/10-pwa-offline.png' | relative_url }}" alt="Mundo glacial, pôster da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Uma PWA — aplicação web progressiva — pode ser instalada no navegador e funcionar com determinados recursos locais. Mas estar instalada não é o mesmo que ter todos os arquivos necessários preparados para uma abertura offline. Quando a conexão cai e o aplicativo fica parado na imagem de abertura, a sensação é de que todos os registros ficaram inacessíveis.
 
@@ -23,7 +22,7 @@ O service worker organiza uma cópia local dos recursos necessários à aplicaç
 
 Quando o computador já informa ausência de rede, o splash não precisa ser exibido; um limite de espera também evita ficar indefinidamente preso à animação. Se os recursos locais estiverem incompletos, o sistema apresenta uma orientação de recuperação em vez de prometer que pode abrir a interface sem os arquivos necessários.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/offline-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/offline-faq.jpg' | relative_url }}" alt="FAQ pública sobre funcionamento offline" loading="lazy"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/offline-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/offline-faq.jpg' | relative_url }}" alt="FAQ pública sobre funcionamento offline" loading="lazy" width="983" height="235"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
 
 ## Como testar com segurança
 
@@ -41,7 +40,7 @@ Fazer, Habituar, Lançar, Capturar e outros recursos locais podem operar com os 
 
 O funcionamento depende das permissões e políticas do navegador, além da disponibilidade do armazenamento local. O sistema não garante que um navegador jamais remova dados ou que uma primeira visita sem rede seja bem-sucedida. Backup continua indispensável.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/offline.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/offline.png' | relative_url }}" alt="Fluxo de preparação do núcleo, imagens opcionais e serviços remotos" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/offline.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/offline.png' | relative_url }}" alt="Fluxo de preparação do núcleo, imagens opcionais e serviços remotos" loading="lazy" width="1680" height="840"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 O objetivo é oferecer uma abertura mais confiável sob as condições esperadas de uma PWA. Para o usuário que trabalha no computador, isso significa poder preparar o aplicativo antes de uma viagem, uma interrupção do Wi-Fi ou um período sem conexão e compreender exatamente quais recursos poderão ser utilizados.
 

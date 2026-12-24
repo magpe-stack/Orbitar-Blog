@@ -9,9 +9,8 @@ image: /assets/images/v019/18-periodizadora.png
 image_alt: "Esfera armilar, obra da sala Tempo"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/18-periodizadora.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/18-periodizadora.png' | relative_url }}" alt="Esfera armilar, obra da sala Tempo" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Quem frequenta uma escola, uma universidade, uma oficina ou participa de reuniões recorrentes costuma lidar com horários que se repetem em determinados dias. Cadastrar uma aula de português manualmente para cada segunda-feira é trabalhoso. Copiar várias atividades para o calendário também pode gerar duplicações e esquecer intervalos. Na v1.19.64, o Orbitar recebeu uma nova ferramenta: **Periodizadora**.
 
@@ -21,7 +20,7 @@ A grade é o **modelo recorrente**. Ela contém atividades definidas por dia da 
 
 Essa distinção foi aperfeiçoada depois de um problema observado ao salvar atividades para dias anteriores à data de início da grade. A atividade podia estar corretamente cadastrada no modelo e não aparecer na semana corrente. Agora é possível consultar a Grade independentemente daquela ocorrência.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/periodizadora-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/periodizadora-faq.jpg' | relative_url }}" alt="FAQ pública explicando Grade, Semana e integração com Agendar" loading="lazy"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/periodizadora-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/periodizadora-faq.jpg' | relative_url }}" alt="FAQ pública explicando Grade, Semana e integração com Agendar" loading="lazy" width="983" height="235"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
 
 ## Cadastre uma grade escolar de exemplo
 
@@ -32,7 +31,7 @@ Essa distinção foi aperfeiçoada depois de um problema observado ao salvar ati
 5. Cadastre Matemática das 19h50 às 20h30 e configure os dias desejados.
 6. Confira a Grade e alterne para Semana para ver as ocorrências com datas. Use as setas de navegação para consultar outra semana e Hoje para retornar.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/periodizadora.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/periodizadora.png' | relative_url }}" alt="Exemplo de grade escolar com Português, intervalo e Matemática organizados por dia e horário" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/periodizadora.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/periodizadora.png' | relative_url }}" alt="Exemplo de grade escolar com Português, intervalo e Matemática organizados por dia e horário" loading="lazy" width="1680" height="980"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 O sistema identifica horários sobrepostos. Um conflito sinaliza que duas atividades compartilham parte do mesmo período, permitindo revisar o planejamento. É possível editar, duplicar ou suspender grades e copiar dias de acordo com os controles disponíveis. Isso é útil para semestres e ciclos de trabalho que mudam ao longo do ano.
 

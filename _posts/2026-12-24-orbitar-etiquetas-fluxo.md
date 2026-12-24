@@ -9,9 +9,8 @@ image: /assets/images/v019/06-etiquetas-fluxo.png
 image_alt: "Anéis entrelaçados, do acervo visual da Galeria"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/06-etiquetas-fluxo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/06-etiquetas-fluxo.png' | relative_url }}" alt="Anéis entrelaçados, do acervo visual da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Uma etiqueta não é uma ação. Ela representa um assunto que pode atravessar várias atividades: Estudos, Trabalho, Família, Projetos ou qualquer classificação que faça sentido. Antes da série de versões 1.19.46 a 1.19.58, manter todas as etiquetas permanentemente na barra lateral de ações competia com o espaço destinado à navegação. As mudanças reorganizaram esse fluxo.
 
@@ -23,7 +22,7 @@ Na página de Orbitar e nas listas de ações, os filtros de etiqueta ajudam a r
 
 O seletor universal surge quando você clica em Etiquetar ou no controle de etiquetas dentro de uma ficha. Ele permite pesquisar, marcar várias etiquetas, navegar por páginas e confirmar a seleção sem expandir a ficha original.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/etiquetas-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/etiquetas-faq.jpg' | relative_url }}" alt="Captura da FAQ sobre gerenciamento e criação de etiquetas" loading="lazy"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/etiquetas-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/etiquetas-faq.jpg' | relative_url }}" alt="Captura da FAQ sobre gerenciamento e criação de etiquetas" loading="lazy" width="983" height="235"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
 
 ## Criar sem interromper o raciocínio
 

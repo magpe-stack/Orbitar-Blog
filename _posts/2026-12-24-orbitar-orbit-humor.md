@@ -9,9 +9,8 @@ image: /assets/images/v019/05-orbit-humor.png
 image_alt: "Pôster Androide, do acervo da Galeria"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/05-orbit-humor.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/05-orbit-humor.png' | relative_url }}" alt="Pôster Androide, do acervo da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Uma ferramenta de organização pode ficar excessivamente séria quando toda interação soa como um formulário. Na v1.19.45, o assistente Orbit recebeu orientações para incorporar humor contextual e espontâneo, preservando suas capacidades anteriores. A novidade não é uma ação separada nem uma nova categoria de registro: faz parte de como o assistente conversa.
 

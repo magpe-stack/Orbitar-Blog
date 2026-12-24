@@ -6,9 +6,12 @@ category: Novidades
 description: O fechamento do ciclo 1.15 reorganiza os menus, centraliza o arquivo e integra as preferências.
 tags: [orbitar, arquivo, atalhos, integração, personalização]
 featured: true
+image_include: "illustrations/v115/integracao-1.svg"
+image_width: 740
+image_height: 360
+image_alt: "Ilustração conceitual: Iniciar"
+image_caption: "Iniciar, arquivar e recomeçar: a maturidade da personalização — ilustração conceitual, não captura de tela."
 ---
-
-<figure class="editorial-figure">{% include illustrations/v115/integracao-1.svg %}<figcaption>Iniciar, arquivar e recomeçar: a maturidade da personalização — ilustração conceitual, não captura de tela.</figcaption></figure>
 
 Uma interface comunica uma maneira de pensar. Os nomes dos menus não são apenas endereços para encontrar botões: eles ajudam a distinguir ações, instrumentos, registros e escolhas sobre o ambiente. As últimas versões do ciclo 1.15 reorganizam essa linguagem.
 
@@ -20,7 +23,7 @@ A distinção evita confundir um arquivo de backup com o ato de arquivar um cont
 
 ## Atalhos pertencem às configurações
 
-<figure class="editorial-figure">{% include illustrations/v115/integracao-2.svg %}<figcaption>Gavetas e retorno à origem — ilustração conceitual, não captura de tela.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v115/integracao-2.svg %}<figcaption>Gavetas e retorno à origem — ilustração conceitual, não captura de tela.</figcaption></figure>
 
 Os nomes dos menus e botões deixam de carregar indicações de combinações de teclas. Na etapa de integração, a ordem principal torna-se Iniciar, Ações, Ferramentas, Dados, Configurações, Sistema e Ajuda. A sequência começa pelas operações de entrada e continuidade, passa pelas atividades e instrumentos e termina pelos recursos de administração e orientação.
 

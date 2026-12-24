@@ -6,9 +6,12 @@ category: Novidades
 description: Das tarefas e hábitos às descobertas pessoais, a série 1.12 transforma registros em oportunidades de reflexão, enquanto a série 1.13 fortalece a continuidade do trabalho.
 tags: [orbitar, autoconhecimento, hábitos, dados, privacidade]
 featured: true
+image_include: "illustrations/v112/capa.svg"
+image_width: 740
+image_height: 360
+image_alt: "Ciclo de observação, reflexão e ação"
+image_caption: "Observar, compreender e agir: um ciclo de aprendizagem pessoal."
 ---
-
-<figure class="editorial-figure">{% include illustrations/v112/capa.svg %}<figcaption>Observar, compreender e agir: um ciclo de aprendizagem pessoal.</figcaption></figure>
 
 Até a versão 1.11.13, o Orbitar havia ampliado os instrumentos disponíveis para organizar a vida. A série 1.12 acrescenta uma pergunta diferente: o que podemos aprender sobre nós mesmos a partir do que fazemos? Não basta reunir tarefas, hábitos e projetos. Também é possível observar como essas atividades se distribuem no tempo e quais mudanças merecem nossa atenção.
 
@@ -18,7 +21,7 @@ O menu Dados nasce dessa diferença. Enquanto as ferramentas ajudam a realizar a
 
 As primeiras versões da série estabeleceram a infraestrutura analítica, o registro voluntário de eventos e o Panorama. A análise de tarefas distingue aspectos da execução e dos prazos; a de hábitos observa frequência e consistência. Ritmos procura padrões temporais, enquanto Ferramentas mostra a frequência de abertura dos instrumentos disponíveis. Abrir uma ferramenta, contudo, não equivale necessariamente a utilizá-la de maneira produtiva.
 
-<figure class="editorial-figure">{% include illustrations/v112/ritmos.svg %}<figcaption>Exemplo fictício de distribuição semanal de registros. A ausência de registro não comprova ausência de atividade.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v112/ritmos.svg %}<figcaption>Exemplo fictício de distribuição semanal de registros. A ausência de registro não comprova ausência de atividade.</figcaption></figure>
 
 Imagine alguém que registra mais tarefas concluídas pela manhã. Essa observação pode motivar uma experiência: reservar um período matinal para atividades que exigem concentração. Mas também pode refletir apenas o horário em que a pessoa costuma atualizar seus registros. A diferença entre observar e explicar é fundamental.
 
@@ -30,7 +33,7 @@ Esses recursos fazem sentido quando usados como perguntas, não como avaliaçõe
 
 ## Uma vida tem muitas dimensões
 
-<figure class="editorial-figure">{% include illustrations/v112/dimensoes.svg %}<figcaption>Roda da vida ilustrativa: diferentes dimensões podem receber atenção em momentos diferentes.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v112/dimensoes.svg %}<figcaption>Roda da vida ilustrativa: diferentes dimensões podem receber atenção em momentos diferentes.</figcaption></figure>
 
 Dimensões permite organizar uma roda da vida personalizável, com avaliações voluntárias de zero a dez. Uma dimensão não avaliada é diferente de uma dimensão avaliada com zero. Evolução acrescenta metas com progresso manual e registros históricos das avaliações. Na versão atual, a comparação histórica utiliza o nome das dimensões, de modo que renomeá-las pode afetar a continuidade da comparação.
 

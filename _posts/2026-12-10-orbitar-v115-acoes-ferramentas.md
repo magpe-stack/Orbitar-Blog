@@ -6,9 +6,12 @@ category: Novidades
 description: As versões 1.15.4 e 1.15.5 reduzem escolhas repetitivas sem reescrever a história pessoal.
 tags: [orbitar, ações, ferramentas, preferências]
 featured: true
+image_include: "illustrations/v115/acoes-ferramentas-1.svg"
+image_width: 740
+image_height: 360
+image_alt: "Ilustração conceitual: Ações"
+image_caption: "Escolher antes de agir: padrões para ações e ferramentas — ilustração conceitual, não captura de tela."
 ---
-
-<figure class="editorial-figure">{% include illustrations/v115/acoes-ferramentas-1.svg %}<figcaption>Escolher antes de agir: padrões para ações e ferramentas — ilustração conceitual, não captura de tela.</figcaption></figure>
 
 Uma decisão pequena, repetida muitas vezes, pode ocupar uma parcela considerável da atenção. Selecionar a mesma prioridade a cada tarefa ou ajustar sempre a mesma precisão de conversão são exemplos de operações que podem ser simplificadas sem eliminar a liberdade de escolha.
 
@@ -22,7 +25,7 @@ Os dias padrão dos hábitos e os tempos de foco e pausa também servem como ref
 
 ## Instrumentos preparados para o próximo uso
 
-<figure class="editorial-figure">{% include illustrations/v115/acoes-ferramentas-2.svg %}<figcaption>Tempo e precisão como escolhas operacionais — ilustração conceitual, não captura de tela.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v115/acoes-ferramentas-2.svg %}<figcaption>Tempo e precisão como escolhas operacionais — ilustração conceitual, não captura de tela.</figcaption></figure>
 
 A v1.15.5 leva essa mesma ideia às ferramentas. A Calculadora pode iniciar com o histórico visível ou não; a Datadora pode abrir na modalidade de cálculo preferida; a Conversora pode iniciar com determinada precisão e notação numérica. A precisão, de um a quinze algarismos significativos, controla a apresentação do resultado; a notação pode ser automática, decimal ou científica.
 

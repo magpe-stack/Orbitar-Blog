@@ -9,9 +9,8 @@ image: /assets/images/v019/14-orbitar-acoes-integradas.png
 image_alt: "Sistema planetário, pôster original do acervo"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/14-orbitar-acoes-integradas.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/14-orbitar-acoes-integradas.png' | relative_url }}" alt="Sistema planetário, pôster original do acervo" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Orbitar é a ação que reúne as demais em uma perspectiva comum. Fazer possui tarefas, Habituar controla práticas, Focar registra concentração, Agendar organiza compromissos, Lançar acolhe acontecimentos, Capturar guarda ideias e Avaliar reúne revisões. A visão Orbitar permite consultar essas diferentes origens sem abrir cada uma das páginas separadamente.
 
@@ -23,7 +22,7 @@ Criar uma tarefa em Fazer deve atualizar a lista correspondente. A mesma tarefa 
 
 Esta arquitetura importa porque dados duplicados podem divergir. Uma ficha independente com um histórico separado poderia indicar que uma tarefa está em andamento enquanto outra cópia a considera concluída. O projeto utiliza os registros existentes e calcula suas projeções a partir deles.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/status.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/status.png' | relative_url }}" alt="Estados de uma tarefa: pendente, executando, pausada e concluída, com seus sinais visuais" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/status.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/status.png' | relative_url }}" alt="Estados de uma tarefa: pendente, executando, pausada e concluída, com seus sinais visuais" loading="lazy" width="1680" height="840"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 ## Um teste simples de integração
 

@@ -6,9 +6,12 @@ category: Novidades
 description: Da organização financeira ao estudo e às conversões, uma evolução que reúne sete ferramentas, identidade visual e continuidade do trabalho.
 tags: [orbitar, ferramentas, planejamento, estudo, persistência, temas]
 featured: true
+image_include: "illustrations/v11113/capa.svg"
+image_width: 720
+image_height: 340
+image_alt: "Sete ferramentas em órbita"
+image_caption: "As sete ferramentas orbitam um mesmo ambiente de trabalho."
 ---
-
-<figure class="editorial-figure">{% include illustrations/v11113/capa.svg %}<figcaption>As sete ferramentas orbitam um mesmo ambiente de trabalho.</figcaption></figure>
 
 No artigo anterior, o Orbitar chegava à versão 1.6.6 com a possibilidade de desenhar mapas mentais. Desde então, o aplicativo ganhou quatro novas ferramentas e passou por uma revisão de sua identidade visual e da maneira como guarda o trabalho em andamento. A versão 1.11.13 encerra esse ciclo de desenvolvimento com uma proposta: reunir diferentes formas de pensar, calcular, planejar e aprender sem fragmentar a organização pessoal.
 
@@ -20,7 +23,7 @@ A versão 1.6.7 padronizou os nomes: Datacalc tornou-se Datadora e Mapear tornou
 
 ## Orçadeira: transformar preços em decisões
 
-<figure class="editorial-figure">{% include illustrations/v11113/orcamento.svg %}<figcaption>Comparar propostas significa considerar mais do que o preço de um item.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v11113/orcamento.svg %}<figcaption>Comparar propostas significa considerar mais do que o preço de um item.</figcaption></figure>
 
 A série 1.7 trouxe o cadastro de itens, quantidades e preços em reais, seguido pelo gerenciamento de múltiplos orçamentos. É possível separar despesas por categoria, duplicar propostas e calcular descontos fixos ou percentuais, frete, taxas e outros acréscimos. Limite e valor realizado ajudam a distinguir previsão de execução.
 
@@ -28,7 +31,7 @@ Imagine uma pequena reforma. Três fornecedores podem oferecer preços diferente
 
 ## Cronografadora: enxergar o tempo de um projeto
 
-<figure class="editorial-figure">{% include illustrations/v11113/tempo.svg %}<figcaption>Etapas, dependências e marcos tornam visível a sequência de um projeto.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v11113/tempo.svg %}<figcaption>Etapas, dependências e marcos tornam visível a sequência de um projeto.</figcaption></figure>
 
 A série 1.8 introduziu cronogramas com etapas, duração em dias corridos e progresso. O gerenciamento de múltiplos projetos foi acompanhado por subetapas, responsáveis, prioridades, cores e marcos. Quatro tipos de dependência temporal permitem representar relações entre atividades; conflitos são sinalizados e a reprogramação exige confirmação.
 
@@ -36,7 +39,7 @@ Em um projeto editorial, por exemplo, a pesquisa antecede a produção e a revis
 
 ## Memorizadora: aprender também é organizar o tempo
 
-<figure class="editorial-figure">{% include illustrations/v11113/memoria.svg %}<figcaption>Cartões frente e verso e revisões distribuídas ao longo do tempo.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v11113/memoria.svg %}<figcaption>Cartões frente e verso e revisões distribuídas ao longo do tempo.</figcaption></figure>
 
 A série 1.9 acrescentou cartões de estudo e baralhos independentes. Cada cartão tem frente e verso; as sessões podem ser sequenciais ou aleatórias, com quantidade configurável e avaliação em quatro níveis. A repetição espaçada local utiliza as avaliações para ajustar os intervalos de revisão. Indicadores, histórico e previsão de sete dias ajudam a planejar o estudo.
 
@@ -44,7 +47,7 @@ Um estudante pode separar vocabulário, conceitos e perguntas de uma disciplina 
 
 ## Conversora: traduzir grandezas sem sair do ambiente
 
-<figure class="editorial-figure">{% include illustrations/v11113/conversao.svg %}<figcaption>Comprimento, temperatura e dados digitais são exemplos de grandezas conversíveis.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v11113/conversao.svg %}<figcaption>Comprimento, temperatura e dados digitais são exemplos de grandezas conversíveis.</figcaption></figure>
 
 A série 1.10 começou com comprimento, massa, volume e temperatura e ampliou a cobertura para doze categorias. A distinção entre unidades digitais SI e IEC evita confundir, por exemplo, quilobytes decimais com kibibytes binários. A precisão pode ser configurada de um a quinze algarismos significativos, com notação automática, decimal ou científica.
 
@@ -52,7 +55,7 @@ Histórico manual, favoritos e conversões simultâneas tornam mais fácil reuti
 
 ## Uma identidade visual compartilhada
 
-<figure class="editorial-figure">{% include illustrations/v11113/temas.svg %}<figcaption>As oito paletas do sistema, representadas em contraste claro e escuro.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v11113/temas.svg %}<figcaption>As oito paletas do sistema, representadas em contraste claro e escuro.</figcaption></figure>
 
 A série 1.11 estabeleceu uma base visual comum para as sete ferramentas: superfícies, bordas, tipografia, foco, campos, resultados e controles de janela. A Calculadora e a Datadora ganharam maximização e restauração; a Mapeadora preservou as cores semânticas de seus nós. A Memorizadora recebeu uma distribuição mais flexível de seus componentes. A Cronografadora mantém a rolagem necessária para suas etapas.
 
@@ -60,7 +63,7 @@ Original, Terracora, Pistashe, Jade, Celeste, Safira, Lavanda e Grená oferecem 
 
 ## Salvar não deveria significar terminar
 
-<figure class="editorial-figure">{% include illustrations/v11113/persistencia.svg %}<figcaption>O arquivo geral reúne dados e preferências das ferramentas.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v11113/persistencia.svg %}<figcaption>O arquivo geral reúne dados e preferências das ferramentas.</figcaption></figure>
 
 Uma ideia em elaboração também tem valor. Por isso, as versões 1.11.6 a 1.11.12 ampliaram o salvamento dos estados em andamento. A Calculadora preserva o cálculo atual; a Datadora guarda campos por modalidade e recalcula resultados ao restaurar; a Mapeadora inclui textos em edição e opções de PDF. A Orçadeira conserva rascunhos por orçamento sem aplicar valores não confirmados. A Cronografadora guarda rascunhos e preferências por projeto, enquanto a Memorizadora preserva cartões em edição e sessões por baralho. A Conversora mantém valores, unidades e preferências de navegação.
 

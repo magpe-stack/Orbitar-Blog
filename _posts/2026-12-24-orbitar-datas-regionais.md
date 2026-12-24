@@ -9,9 +9,8 @@ image: /assets/images/v019/04-datas-regionais.png
 image_alt: "Pôster Relógio solar"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/04-datas-regionais.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/04-datas-regionais.png' | relative_url }}" alt="Pôster Relógio solar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 O formato 2026-12-24 é inequívoco para armazenamento computacional, mas muitos brasileiros preferem visualizar 24/12/2026. Quando uma ferramenta respeita a preferência e outra continua exibindo uma sequência diferente, a inconsistência gera atrito. A v1.19.44 revisou o tratamento regional para ampliar o uso da preferência de data e horário em diferentes áreas.
 
@@ -27,7 +26,7 @@ Abra **Configurações → Preferências**. Escolha a apresentação de data bra
 
 Depois, faça um teste com um relatório e uma ferramenta: abra Dados → Meu Dia, consulte um período de acompanhamento e examine uma atividade na Periodizadora ou na Cronografadora. Esta é uma forma prática de conferir a apresentação. Os campos nativos de data podem ser influenciados pelo navegador e pelas configurações regionais do sistema; por isso, nem todo seletor gráfico externo ao aplicativo está sob controle absoluto do Orbitar.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/datas.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/datas.png' | relative_url }}" alt="A mesma data exibida nos três formatos regionais oferecidos pelo Orbitar" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/datas.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/datas.png' | relative_url }}" alt="A mesma data exibida nos três formatos regionais oferecidos pelo Orbitar" loading="lazy" width="1680" height="840"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 ## Datas úteis para decisões
 

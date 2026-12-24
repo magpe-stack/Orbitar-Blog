@@ -1,0 +1,11 @@
+{% assign cover_post = include.post %}
+{% if cover_post.image %}
+  <img src="{{ cover_post.image | relative_url }}" alt="{{ cover_post.image_alt | escape }}"{% if cover_post.image_width and cover_post.image_height %} width="{{ cover_post.image_width }}" height="{{ cover_post.image_height }}"{% endif %}{% if include.context == 'hero' or include.context == 'post' %} fetchpriority="high"{% else %} loading="lazy" decoding="async"{% endif %}>
+{% elsif cover_post.image_include %}
+  {% assign cover_path = cover_post.image_include %}
+  {% capture embedded_cover %}{% include {{ cover_path }} %}{% endcapture %}
+  {% capture gradient_id %}{{ include.context }}-{{ cover_post.slug | slugify }}-g{% endcapture %}
+  {% capture gradient_attr %}id="{{ gradient_id }}"{% endcapture %}
+  {% capture gradient_ref %}url(#{{ gradient_id }}){% endcapture %}
+  {{ embedded_cover | replace: 'id="g"', gradient_attr | replace: 'url(#g)', gradient_ref }}
+{% endif %}

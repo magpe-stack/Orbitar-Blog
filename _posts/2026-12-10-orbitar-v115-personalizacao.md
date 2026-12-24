@@ -6,9 +6,12 @@ category: Novidades
 description: A série 1.15 transforma escolhas visuais, regionais e de trabalho em preferências integradas.
 tags: [orbitar, personalização, aparência, interface]
 featured: true
+image_include: "illustrations/v115/personalizacao-1.svg"
+image_width: 740
+image_height: 360
+image_alt: "Ilustração conceitual: Aparência"
+image_caption: "Um ambiente que se adapta: personalizar sem perder a identidade — ilustração conceitual, não captura de tela."
 ---
-
-<figure class="editorial-figure">{% include illustrations/v115/personalizacao-1.svg %}<figcaption>Um ambiente que se adapta: personalizar sem perder a identidade — ilustração conceitual, não captura de tela.</figcaption></figure>
 
 Uma ferramenta de organização pessoal não precisa impor a mesma experiência a todas as pessoas. Quem trabalha com muitas janelas tem necessidades diferentes de quem abre o aplicativo apenas para registrar um hábito. A personalização do Orbitar parte dessa diferença: o ambiente pode mudar sem que a história registrada nele precise mudar.
 
@@ -20,7 +23,7 @@ Uma interface mais discreta pode favorecer a concentração; uma fonte maior pod
 
 ## A interface como espaço de trabalho
 
-<figure class="editorial-figure">{% include illustrations/v115/personalizacao-2.svg %}<figcaption>A interface como espaço adaptável — ilustração conceitual, não captura de tela.</figcaption></figure>
+<figure class="editorial-figure media-landscape">{% include illustrations/v115/personalizacao-2.svg %}<figcaption>A interface como espaço adaptável — ilustração conceitual, não captura de tela.</figcaption></figure>
 
 A v1.15.2 introduz densidade, página inicial, dicas contextuais e restauração opcional das janelas de ferramentas. Densidade diz respeito à quantidade de espaço ocupado pelos elementos; não é uma medida de produtividade. A página inicial, por sua vez, determina onde começa a sessão, não quais atividades são mais importantes. As dimensões das janelas continuam sob os mecanismos próprios das ferramentas.
 

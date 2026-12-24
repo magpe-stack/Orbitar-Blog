@@ -9,9 +9,8 @@ image: /assets/images/v019/01-capturar-semaforo.png
 image_alt: "Pôster Pensamento, da Galeria do Orbitar"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/01-capturar-semaforo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/01-capturar-semaforo.png' | relative_url }}" alt="Pôster Pensamento, da Galeria do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Uma ideia surge durante uma reunião, enquanto lemos ou quando estamos prestes a iniciar outra tarefa. Se não houver um lugar para guardá-la, ela pode interromper o que estamos fazendo. Se todas as ideias forem transformadas imediatamente em tarefas, o resultado pode ser uma lista de obrigações que nunca desejamos assumir. **Capturar**, no Orbitar, existe para separar a inspiração da decisão — e o semáforo manual, aperfeiçoado na v1.19.39, torna essa separação mais visível.
 
@@ -29,7 +28,7 @@ Não confunda o semáforo com um sistema de prioridade absoluta. Um ponto amarel
 4. Quando começar a montar o material, marque a fase correspondente. Se mudar de ideia, altere a marcação.
 5. Consulte Orbitar e filtre Capturar para acompanhar as ideias junto das outras ações.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/semaforo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/semaforo.png' | relative_url }}" alt="Legenda visual dos estados de uma ideia e suas cores correspondentes" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/semaforo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/semaforo.png' | relative_url }}" alt="Legenda visual dos estados de uma ideia e suas cores correspondentes" loading="lazy" width="1680" height="840"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 ## Da inspiração ao compromisso
 

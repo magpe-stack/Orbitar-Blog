@@ -9,9 +9,8 @@ image: /assets/images/v019/16-confirmacoes.png
 image_alt: "Superação, da sala Consciência na Galeria"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/16-confirmacoes.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/16-confirmacoes.png' | relative_url }}" alt="Superação, da sala Consciência na Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Uma das frustrações mais comuns em programas é clicar num botão e não saber se a operação realmente aconteceu. Em uma ficha de hábito, por exemplo, a marcação pode aumentar um total na própria interface; mas, se o usuário não notar a diferença, talvez clique novamente e registre duas ocorrências sem intenção. A v1.19.61 introduziu confirmações de ações para reduzir essa ambiguidade.
 
@@ -25,7 +24,7 @@ No Orbitar, as confirmações aparecem temporariamente acima do rodapé, com inf
 
 Ao concluir uma tarefa, a mensagem pode indicar “Tarefa concluída” seguida do nome. Em Habituar, uma nova sessão pode produzir “Sessão do hábito concluída” ou “Hábito registrado”. Ao iniciar ou pausar um cronômetro, a mensagem identifica a transição. Um lançamento salvo ou uma avaliação registrada também recebe confirmação.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/confirmacoes.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/confirmacoes.png' | relative_url }}" alt="Sequência visual conceitual: clique, gravação validada, confirmação ou mensagem de erro" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/confirmacoes.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/confirmacoes.png' | relative_url }}" alt="Sequência visual conceitual: clique, gravação validada, confirmação ou mensagem de erro" loading="lazy" width="1680" height="840"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 Essas mensagens precisam corresponder à operação que de fato ocorreu. Se a gravação falha por um problema no armazenamento ou por um conflito de outra aba, o aplicativo deve informar a falha, e não apresentar sucesso. O registro e o XP da conclusão são preservados ou revertidos juntos quando a gravação não pode ser confirmada.
 

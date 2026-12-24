@@ -61,3 +61,10 @@ Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por 
 - As 40 imagens de capa passam a declarar largura e altura intrínsecas; miniaturas sem faixas laterais, cortes, esticamento ou altura artificial.
 - Destaque principal e capas da leitura sem molduras horizontais vazias. Duas colunas em telas largas e uma coluna em telas menores.
 - Preservados 58 artigos, imagens, temas e verificador de atualizações.
+
+## v0.1.12 — 2026-12-24
+- Componente editorial único, utilizado na página inicial, nas categorias e nas recomendações de leitura.
+- Capas de 40 artigos movidas para o cabeçalho editorial, com fotografias verticais ao lado do título e ilustrações horizontais em sua proporção natural.
+- Reutilização das ilustrações existentes de mais dez artigos antigos, com metadados de proporção; os oito artigos originalmente sem ilustração mantêm o formato textual.
+- Imagens internas, capturas e diagramas sem molduras artificiais ou corte; dimensões intrínsecas registradas nas imagens de arquivo e links para ampliação.
+- Página Sobre alinhada à coluna de leitura; conteúdo, legendas, imagens, oito temas e atualizador preservados.

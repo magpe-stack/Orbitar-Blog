@@ -9,9 +9,8 @@ image: /assets/images/v019/11-gamificacao-identidade.png
 image_alt: "Avatar masculino 01 do próprio Orbitar"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/11-gamificacao-identidade.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/11-gamificacao-identidade.png' | relative_url }}" alt="Avatar masculino 01 do próprio Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 A primeira experiência em um jogo costuma envolver a escolha de um nome, uma identidade visual e a descoberta das regras. Depois dessa etapa, porém, não faz sentido obrigar o jogador a voltar a uma tela de configuração toda vez que deseja consultar seu progresso. A v1.19.52 modificou a navegação de entrada da gamificação do Orbitar.
 
@@ -31,7 +30,7 @@ Não se trata de bloquear a aba Início. Ela continua disponível para modificar
 4. Saia para uma ação qualquer e entre novamente em Gamificação. Com perfil completo, a área Identidade deve abrir.
 5. Explore as abas Início, Loja e Galeria quando quiser modificar o perfil, adquirir artigos ou revelar obras.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/identidade.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/identidade.png' | relative_url }}" alt="Fluxo visual: primeiro acesso abre Início; perfil com nome e avatar abre Identidade" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/identidade.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/identidade.png' | relative_url }}" alt="Fluxo visual: primeiro acesso abre Início; perfil com nome e avatar abre Identidade" loading="lazy" width="1680" height="840"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 As imagens de avatar e os artigos colecionáveis fazem parte do acervo artístico do aplicativo. Elas são colorizadas conforme o tema ativo na interface. A imagem de abertura deste artigo pertence a esse acervo e não mostra o perfil de uma pessoa.
 

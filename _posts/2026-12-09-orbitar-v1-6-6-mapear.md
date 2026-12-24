@@ -6,9 +6,11 @@ category: Novidades
 description: Mapear, janelas recolhíveis, salvamento integrado e compartilhamento em PDF.
 tags: [orbitar, mapear, mapas mentais, pdf, planejamento]
 featured: false
+image_include: "illustrations/v166/mapear.svg"
+image_width: 740
+image_height: 470
+image_alt: "Janela do Mapear com um mapa de planejamento semanal"
 ---
-
-<figure class="editorial-figure" role="img" aria-label="Janela do Mapear com um mapa de planejamento semanal">{% include illustrations/v166/mapear.svg %}</figure>
 
 Uma ideia nem sempre nasce como uma tarefa. Às vezes surge como uma pergunta, um conjunto de possibilidades ou uma relação entre assuntos que ainda não conseguimos explicar em palavras. A série 1.6 do Orbitar acrescenta uma ferramenta para esse momento: **Mapear**.
 
@@ -16,7 +18,7 @@ As imagens deste artigo são reconstruções ilustrativas das interfaces, basead
 
 ## Três ferramentas, três maneiras de pensar
 
-<figure class="editorial-figure" role="img" aria-label="Miniaturas da Calculadora e da Datacalc com resultados de exemplo">{% include illustrations/v166/calculadoras.svg %}</figure>
+<figure class="editorial-figure media-landscape" role="img" aria-label="Miniaturas da Calculadora e da Datacalc com resultados de exemplo">{% include illustrations/v166/calculadoras.svg %}</figure>
 
 A Calculadora resolve questões numéricas. A Datacalc ajuda a investigar intervalos, idades, prazos e dias úteis. O Mapear acrescenta uma dimensão visual: permite relacionar conceitos antes de decidir o que fazer com eles. As três ferramentas ficam disponíveis no menu Ferramentas, sem exigir que o usuário abandone sua atividade principal.
 
@@ -32,7 +34,7 @@ A janela ganhou redimensionamento e maximização na versão 1.6.2. A posição 
 
 ## Janelas que não precisam disputar espaço
 
-<figure class="editorial-figure" role="img" aria-label="Janela do Mapear e miniaturas dos botões de restauração na barra inferior">{% include illustrations/v166/janelas.svg %}</figure>
+<figure class="editorial-figure media-landscape" role="img" aria-label="Janela do Mapear e miniaturas dos botões de restauração na barra inferior">{% include illustrations/v166/janelas.svg %}</figure>
 
 Uma ferramenta aberta não precisa permanecer visível o tempo todo. A versão 1.6.0.1 introduziu o recolhimento compartilhado das janelas. O botão de menos retira a janela da área de trabalho sem equivaler ao fechamento. A barra inferior oferece acesso às ferramentas recolhidas, ao lado do acesso à órbita quando esta está disponível.
 
@@ -40,7 +42,7 @@ Isso é particularmente útil quando um mapa ainda está sendo elaborado e o usu
 
 ## Vários mapas, um único arquivo
 
-<figure class="editorial-figure" role="img" aria-label="Gerenciador de mapas com três rascunhos e representação do salvamento geral">{% include illustrations/v166/salvar.svg %}</figure>
+<figure class="editorial-figure media-landscape" role="img" aria-label="Gerenciador de mapas com três rascunhos e representação do salvamento geral">{% include illustrations/v166/salvar.svg %}</figure>
 
 Na versão 1.6.3, o gerenciamento de mapas passou a seguir a lógica de armazenamento do Orbitar. O botão Novo permite criar rascunhos com nomes diferentes. A lista permite renomear, duplicar e excluir mapas, com paginação para organizar o espaço disponível.
 
@@ -50,7 +52,7 @@ Essa distinção importa: o arquivo geral preserva os dados editáveis, enquanto
 
 ## Um mapa que pode sair do Orbitar
 
-<figure class="editorial-figure" role="img" aria-label="Janela de geração de PDF com opções de papel e prévia de um mapa">{% include illustrations/v166/pdf.svg %}</figure>
+<figure class="editorial-figure media-landscape" role="img" aria-label="Janela de geração de PDF com opções de papel e prévia de um mapa">{% include illustrations/v166/pdf.svg %}</figure>
 
 A versão 1.6.4 introduziu o botão Gerar PDF. O documento considera o mapa inteiro, inclusive elementos que estejam fora da área visível. Há opções de papel A3, A4, A5, Carta e tamanho ajustado ao mapa, além de orientação automática, retrato ou paisagem. O fundo pode ser branco ou acompanhar o tema; título e data de exportação são opcionais.
 

@@ -9,9 +9,8 @@ image: /assets/images/v017/orbit.svg
 image_alt: "Referências oficiais dentro das conversas sobre o aplicativo."
 image_width: 900
 image_height: 480
+image_caption: "Ilustração editorial conceitual; não é captura de tela."
 ---
-
-<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/orbit.svg' | relative_url }}" alt="Referências oficiais dentro das conversas sobre o aplicativo." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 Uma resposta de inteligência artificial pode ser útil e ainda assim estar incompleta. Quando a pergunta envolve um software em evolução, a possibilidade de consultar sua documentação é particularmente valiosa. A versão 1.19.34 introduziu uma integração documental específica nas conversas do Orbit.
 

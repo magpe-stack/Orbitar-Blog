@@ -9,9 +9,8 @@ image: /assets/images/v019/08-habito-dia.png
 image_alt: "Ciclos da vida, da sala Tempo da Galeria"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/08-habito-dia.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/08-habito-dia.png' | relative_url }}" alt="Ciclos da vida, da sala Tempo da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Nem todas as práticas acontecem ao amanhecer, depois do almoço ou no início da noite. Algumas surgem várias vezes ao longo do dia conforme as oportunidades. Um estudante pode revisar uma palavra quando espera um transporte; um pesquisador pode anotar uma referência quando a encontra. Definir obrigatoriamente uma meta e um horário para essas situações não representa bem o comportamento real.
 
@@ -27,7 +26,7 @@ A v1.19.49 introduziu **Dia**, um período de 24 horas para hábitos livres. Ele
 
 Quando Dia está selecionado, a meta diária fixa deixa de ser exigida para aquela modalidade. Em vez de informar um total que substitui o anterior, o controle pede realizações a acrescentar. Para Mirar, a quantidade a acrescentar corresponde à unidade observada; para Negativar, registra-se uma evitação. O valor é acumulado no dia escolhido.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/dia-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/dia-faq.jpg' | relative_url }}" alt="FAQ pública sobre hábitos livres no período Dia" loading="lazy"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/dia-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/dia-faq.jpg' | relative_url }}" alt="FAQ pública sobre hábitos livres no período Dia" loading="lazy" width="983" height="235"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
 
 ## Uma rotina que acontece de maneira irregular
 
@@ -35,7 +34,7 @@ Suponha que configure “Revisar vocabulário” com período Dia, sem duração
 
 Se a atividade tem começo e término conhecidos, mantenha a duração habilitada e registre as sessões reais. Não use um cronômetro para as 24 horas completas: Dia representa a janela em que a prática pode acontecer, não a duração da prática.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/habito-dia.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/habito-dia.png' | relative_url }}" alt="Relógio de 24 horas com quatro ocorrências de exemplo em horários diferentes" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/habito-dia.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/habito-dia.png' | relative_url }}" alt="Relógio de 24 horas com quatro ocorrências de exemplo em horários diferentes" loading="lazy" width="1680" height="980"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 ## O que muda em Dados e na órbita
 

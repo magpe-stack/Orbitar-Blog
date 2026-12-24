@@ -9,9 +9,8 @@ image: /assets/images/v019/20-xp-universal.png
 image_alt: "Medalha Despertar, artigo de conquista do acervo do Orbitar"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/20-xp-universal.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/20-xp-universal.png' | relative_url }}" alt="Medalha Despertar, artigo de conquista do acervo do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Concluir uma tarefa nem sempre significa passar vários minutos em execução. Às vezes, uma atividade consiste em confirmar presença, lembrar um compromisso, organizar uma ideia ou escrever uma reflexão. Embora sejam acontecimentos relevantes, o modelo original de XP temporal do Orbitar não recompensava aqueles que não possuíam duração elegível. A v1.19.71 amplia essa regra por meio de uma recompensa mínima de conclusão.
 
@@ -21,7 +20,7 @@ Com a gamificação ativa, as ações temporais mantêm seus pesos originais: Fo
 
 Toda conclusão elegível passa a garantir pelo menos 1 XP. Se o tempo já creditado à conclusão produz um valor inferior a 1 XP, o aplicativo complementa a diferença. Se não há nenhum tempo ou crédito temporal elegível, concede 1 XP inteiro. Uma hora de Fazer continua correspondendo a 15 XP, não a 16 XP por uma conclusão adicional.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/xp.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/xp.png' | relative_url }}" alt="Gráfico de pesos temporais por hora e linha de recompensa mínima de 1 XP" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/xp.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/xp.png' | relative_url }}" alt="Gráfico de pesos temporais por hora e linha de recompensa mínima de 1 XP" loading="lazy" width="1680" height="980"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 ## Quais ações passam a ser recompensadas?
 
@@ -45,7 +44,7 @@ Se utiliza um hábito livre no período Dia, cada registro positivo elegível re
 
 Abra Agendar, selecione uma ocorrência válida que já tenha começado e, quando tiver sido cumprida, use **Concluir** com o cronômetro parado. A presença fica registrada com o instante de confirmação, sem início e término fictícios. Se conhece o intervalo real, use Registrar ou o cronômetro.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/xp-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/xp-faq.jpg' | relative_url }}" alt="FAQ pública explicando o XP mínimo e a manutenção dos pesos temporais" loading="lazy"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/xp-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/xp-faq.jpg' | relative_url }}" alt="FAQ pública explicando o XP mínimo e a manutenção dos pesos temporais" loading="lazy" width="983" height="235"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
 
 ## Uma economia íntegra
 

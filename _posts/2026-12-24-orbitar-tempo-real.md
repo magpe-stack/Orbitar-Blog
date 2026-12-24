@@ -9,9 +9,8 @@ image: /assets/images/v019/02-tempo-real.png
 image_alt: "Pôster Ampulheta cósmica"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/02-tempo-real.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/02-tempo-real.png' | relative_url }}" alt="Pôster Ampulheta cósmica" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Quantos minutos você gastou lendo um texto? A pergunta parece simples quando o trabalho termina, mas frequentemente obriga a interromper a atividade para fazer uma conta. Pior: uma previsão de 40 minutos pode parecer um resultado mesmo quando o trabalho não aconteceu. Entre as versões 1.19.40 e 1.19.41, o Orbitar passou a privilegiar informações que a pessoa consegue observar: **data, hora de início e data, hora de término**.
 
@@ -21,7 +20,7 @@ Em Fazer, você pode iniciar o cronômetro, pausar e retomar a tarefa, ou regist
 
 Lançar é a opção para uma atividade que já ocorreu. Ao criar o lançamento, indique início e término; o total é calculado automaticamente. Quando só souber o término, deixe o início em branco. O lançamento continua válido, mas sem duração conhecida. Depois de salvar, a ficha preserva o horário original: Histórico mostra as sessões existentes, enquanto Complementar permite acrescentar outro intervalo real. Isso evita sobrescrever o que já foi registrado.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/intervalo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/intervalo.png' | relative_url }}" alt="Linha do tempo indicando 14h10, 15h05 e 55 minutos, com uma sessão de foco sobreposta" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/intervalo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/intervalo.png' | relative_url }}" alt="Linha do tempo indicando 14h10, 15h05 e 55 minutos, com uma sessão de foco sobreposta" loading="lazy" width="1680" height="840"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 ## Um exemplo atravessando a meia-noite
 

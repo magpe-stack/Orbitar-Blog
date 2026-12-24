@@ -9,9 +9,8 @@ image: /assets/images/v018/ciclo-diario.svg
 image_alt: "Uma documentação organizada em 26 capítulos para aprender no próprio ritmo."
 image_width: 1200
 image_height: 340
+image_caption: "Ilustração editorial conceitual; não é captura de tela."
 ---
-
-<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v018/ciclo-diario.svg' | relative_url }}" alt="Uma documentação organizada em 26 capítulos para aprender no próprio ritmo." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 A série 1.19 marca uma mudança importante: o conhecimento sobre o Orbitar ganhou uma estrutura documental mais abrangente. O Manual Oficial organiza a apresentação do aplicativo, suas ações, ferramentas, dados, configurações, gamificação, inteligência artificial e boas práticas em 26 capítulos. Existe também uma versão simplificada para orientar os primeiros passos.
 

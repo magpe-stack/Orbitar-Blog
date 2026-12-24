@@ -9,9 +9,8 @@ image: /assets/images/v019/03-habitos-controle-claro.png
 image_alt: "Girassóis do acervo visual da Galeria"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/03-habitos-controle-claro.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/03-habitos-controle-claro.png' | relative_url }}" alt="Girassóis do acervo visual da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Abrir uma ficha de hábito e encontrar um número sem explicação pode gerar uma dúvida legítima: esse número indica sessões realizadas, a meta do dia ou minutos? A evolução da v1.19.42 concentrou-se em tornar esses controles mais claros e legíveis. O objetivo é que uma marcação represente algo que você compreende, em vez de exigir que adivinhe o significado de um campo.
 
@@ -27,7 +26,7 @@ Ao criar ou editar um hábito, as abas Geral, Horários e Duração permitem con
 
 Nas fichas com cronômetro, Iniciar começa a contagem, Pausar interrompe temporariamente e Concluir finaliza a sessão. Registrar abre a opção de informar um intervalo realizado quando o cronômetro não está ativo. Os históricos preservam as sessões e mostram horários reais. A ficha também apresenta o dia de referência, o progresso observado e a sequência.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/habit.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/habit.png' | relative_url }}" alt="Três modalidades de hábito: prática, evitação e quantidade, distintas do tempo registrado" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/habit.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/habit.png' | relative_url }}" alt="Três modalidades de hábito: prática, evitação e quantidade, distintas do tempo registrado" loading="lazy" width="1680" height="840"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 ## Não confunda sequência com obrigação
 

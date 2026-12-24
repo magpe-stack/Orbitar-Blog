@@ -9,9 +9,8 @@ image: /assets/images/v019/12-protecao-saida.png
 image_alt: "Bússola, imagem original da Galeria"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/12-protecao-saida.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/12-protecao-saida.png' | relative_url }}" alt="Bússola, imagem original da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Você inicia uma tarefa, trabalha durante algum tempo, alterna para outro programa e, ao terminar o expediente, fecha a janela. Só depois percebe que o cronômetro do Orbitar ainda estava em andamento. O registro de uma atividade é especialmente importante quando o tempo influencia relatórios e a gamificação.
 
@@ -23,7 +22,7 @@ A proteção consulta cronômetros em Fazer, Habituar, Agendar e sessões de Lan
 
 No rodapé, o controle **Ativas** permite consultar o conjunto de execuções e abrir a ficha correspondente. Isso facilita encontrar ações que ficaram fora da lista atualmente visível ou que estão em outra página.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/saida-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/saida-faq.jpg' | relative_url }}" alt="FAQ pública sobre ações ativas e confirmação de saída" loading="lazy"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/saida-faq.jpg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/saida-faq.jpg' | relative_url }}" alt="FAQ pública sobre ações ativas e confirmação de saída" loading="lazy" width="983" height="235"></a><figcaption>Captura real da FAQ pública do Orbitar v1.19.71 (24/12/2026), sem dados de usuários.</figcaption></figure>
 
 ## Três decisões possíveis
 

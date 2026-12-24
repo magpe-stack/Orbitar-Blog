@@ -9,9 +9,8 @@ image: /assets/images/v019/09-desktop-copilot.png
 image_alt: "Metrópole, pôster da sala Futuros"
 image_width: 600
 image_height: 800
+image_caption: "Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface."
 ---
-
-<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/09-desktop-copilot.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/09-desktop-copilot.png' | relative_url }}" alt="Metrópole, pôster da sala Futuros" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 O Orbitar foi concebido para uma experiência de organização em telas maiores. A mensagem “Experiências grandiosas merecem ser visualizadas em telas maiores” explica essa escolha quando o aplicativo é aberto em um telefone. Entretanto, um computador não deixa de ser um computador porque o navegador reservou parte da janela para um painel lateral.
 
@@ -27,7 +26,7 @@ O ajuste verifica sinais do navegador que indicam o uso de celular. Tablets e na
 
 Abra o Orbitar em um computador. Redimensione a janela para ocupar cerca de dois terços da tela. Se estiver utilizando um navegador com uma barra lateral, abra-a. Confira se o aplicativo permanece acessível e se você consegue voltar à largura original. A mudança não transforma o Orbitar em um aplicativo móvel completo, nem garante que todos os controles fiquem confortáveis em qualquer dimensão extrema.
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/desktop.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/desktop.png' | relative_url }}" alt="Ilustração da diferença entre desktop em tela cheia e desktop com painel lateral" loading="lazy"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v019/desktop.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/desktop.png' | relative_url }}" alt="Ilustração da diferença entre desktop em tela cheia e desktop com painel lateral" loading="lazy" width="1680" height="840"></a><figcaption>Infográfico editorial com dados fictícios, elaborado para explicar o funcionamento; não representa uma tela do aplicativo.</figcaption></figure>
 
 Caso uma área fique comprimida, experimente reduzir o zoom com as opções do navegador, recolher fichas ou organizar as janelas de forma diferente. Não é necessário fechar a ferramenta de leitura ou assistência apenas para impedir que a mensagem de celular apareça.
 
