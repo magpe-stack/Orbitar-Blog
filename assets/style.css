@@ -167,3 +167,55 @@ nav .nav-update:hover{background:var(--c2)}
 @media(max-width:360px){
   .articles .article-card--portrait{grid-template-columns:minmax(0,32%) minmax(0,1fr)}
 }
+
+/* v0.1.14 — apresentação ilustrada do Orbitar, integrada ao tema do blog. */
+nav a[aria-current="page"]{font-weight:700;text-decoration:underline;text-underline-offset:6px}
+.product-intro{width:100%;min-width:0;overflow-wrap:break-word}
+.product-intro h1{font-size:clamp(2.3rem,5vw,4.05rem);margin:0 0 18px}
+.product-intro h2{font-size:clamp(1.6rem,2.9vw,2.05rem);margin:0 0 13px;line-height:1.15}
+.product-intro p{margin:0 0 16px}
+.product-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,30%);gap:clamp(24px,5vw,52px);align-items:center;padding:clamp(22px,3.8vw,42px);background:var(--surface);border:1px solid var(--c2);border-radius:16px}
+.product-hero-copy,.product-split>*,.product-portrait>*,.product-panel{min-width:0}
+.product-hero-copy .lead{font-size:clamp(1.08rem,2vw,1.23rem);line-height:1.6}
+.product-art,.product-mini-art,.product-figure{margin:0;min-width:0;max-width:100%;text-align:center}
+.product-art img,.product-mini-art img,.product-figure img{display:block;width:auto;height:auto;max-width:100%;margin-inline:auto;border-radius:9px}
+.product-art img{max-height:340px}
+.product-intro figcaption{font-size:.77rem;line-height:1.45;color:var(--muted);margin:8px auto 0}
+.product-section{margin-top:clamp(30px,5vw,48px)}
+.product-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,28px);align-items:center}
+.product-table{min-width:0;border:1px solid var(--c2);background:var(--surface);border-radius:10px;overflow:hidden}
+.product-table table{width:100%;border-collapse:collapse;font-size:.91rem;line-height:1.38;text-align:left}
+.product-table thead{background:var(--art-bg);color:var(--accent)}
+.product-table th,.product-table td{padding:10px 12px;vertical-align:top}
+.product-table thead th{font-weight:700}
+.product-table tbody th{width:28%;font-weight:650;color:var(--accent)}
+.product-table tbody tr{border-top:1px solid var(--c2)}
+.product-figure a{display:block;max-width:100%;border-radius:9px}
+.product-figure img{width:100%;height:auto}
+.product-tool-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;margin:0;padding:0}
+.product-tool-list li{display:flex;min-width:0;flex-direction:column;gap:3px;padding:12px;background:var(--surface);border:1px solid var(--c2);border-radius:8px;line-height:1.4}
+.product-tool-list strong{color:var(--accent);font-size:.94rem;overflow-wrap:break-word}
+.product-tool-list span{font-size:.86rem;color:var(--muted)}
+.product-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:clamp(30px,5vw,48px)}
+.product-panel{background:var(--surface);border:1px solid var(--c2);border-radius:12px;padding:clamp(16px,2.5vw,24px)}
+.product-portrait{display:grid;grid-template-columns:minmax(0,30%) minmax(0,1fr);align-items:start;gap:16px}
+.product-portrait h2{font-size:clamp(1.35rem,2vw,1.65rem)}
+.product-portrait p{font-size:.95rem;line-height:1.55;margin-bottom:0}
+.product-mini-art img{width:100%;height:auto}
+.product-system{background:var(--surface)}
+.product-links{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;font-size:.92rem}
+.product-links .cta{margin-left:auto}
+@media(max-width:900px){
+  .product-split,.product-feature-grid{grid-template-columns:minmax(0,1fr)}
+  .product-figure img{max-width:min(100%,680px)}
+  .product-portrait{grid-template-columns:minmax(0,min(30%,150px)) minmax(0,1fr)}
+  .product-links .cta{margin-left:0}
+}
+@media(max-width:600px){
+  .product-hero{grid-template-columns:minmax(0,1fr);gap:20px}
+  .product-art img{max-height:260px}
+  .product-tool-list{gap:8px}
+  .product-tool-list li{padding:10px}
+  .product-portrait{grid-template-columns:minmax(0,30%) minmax(0,1fr);gap:12px}
+  .product-table th,.product-table td{padding:9px 8px}
+}

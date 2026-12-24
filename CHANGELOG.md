@@ -75,3 +75,9 @@ Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por 
 - As 30 capas anteriores dos artigos antigos (incluindo os 27 diagramas e ilustrações horizontais) voltam ao corpo dos textos correspondentes, com suas legendas e proporções originais.
 - Os oito artigos antigos anteriormente sem capa também recebem ilustrações verticais. Nenhum artigo, recurso visual ou conteúdo excluído.
 - Modelo horizontal removido da listagem; manutenção da navegação, temas e sistema de atualizações.
+
+## v0.1.14 — 2026-12-24
+- Novo item O que é? imediatamente após Sobre no menu de todas as páginas.
+- Página de apresentação em /o-que-e/, com síntese dos recursos do Orbitar v1.19.71, tabela das oito ações, lista das oito ferramentas, Dados, Orbit, gamificação, preferências e backup.
+- Ilustrações e infográficos do acervo original com proporções preservadas, links para ampliação e acesso ao aplicativo, Manual, FAQ e GitHub.
+- Preservados os 58 artigos, capas, temas e sistema de atualizações.

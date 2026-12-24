@@ -24,6 +24,7 @@
     <a href="{{ '/' | relative_url }}">Início</a>
     <a href="{{ '/categorias/' | relative_url }}">Categorias</a>
     <a href="{{ '/sobre/' | relative_url }}">Sobre</a>
+    <a href="{{ '/o-que-e/' | relative_url }}"{% if page.url == "/o-que-e/" %} aria-current="page"{% endif %}>O que é?</a>
     <a href="https://magpe-stack.github.io/Orbitar/">Abrir Orbitar ↗</a>
     <button class="nav-update" id="blog-updates-open" type="button" aria-haspopup="dialog" aria-controls="blog-updates-dialog">Atualizações</button>
   </nav>
