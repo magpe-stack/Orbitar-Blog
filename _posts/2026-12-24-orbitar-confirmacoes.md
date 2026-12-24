@@ -7,6 +7,8 @@ description: "Confirmações temporárias e mensagens de erro informam o resulta
 tags: [orbitar, v1.19, confirmacoes]
 image: /assets/images/v019/16-confirmacoes.png
 image_alt: "Superação, da sala Consciência na Galeria"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/16-confirmacoes.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/16-confirmacoes.png' | relative_url }}" alt="Superação, da sala Consciência na Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

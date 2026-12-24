@@ -7,6 +7,8 @@ description: "Conheça o painel de avisos no canto inferior direito e sua difere
 tags: [orbitar, v1.19, lembretes-diarios]
 image: /assets/images/v019/17-lembretes-diarios.png
 image_alt: "Primeiro passo, pôster da Galeria"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/17-lembretes-diarios.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/17-lembretes-diarios.png' | relative_url }}" alt="Primeiro passo, pôster da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

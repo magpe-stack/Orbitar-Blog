@@ -7,6 +7,8 @@ description: "A v1.19.71 recompensa conclusões sem duração com 1 XP, preserva
 tags: [orbitar, v1.19, xp-universal]
 image: /assets/images/v019/20-xp-universal.png
 image_alt: "Medalha Despertar, artigo de conquista do acervo do Orbitar"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/20-xp-universal.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/20-xp-universal.png' | relative_url }}" alt="Medalha Despertar, artigo de conquista do acervo do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

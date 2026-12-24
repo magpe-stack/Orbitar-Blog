@@ -7,6 +7,8 @@ description: "O novo botão Instalar e as possibilidades de uma PWA."
 tags: [orbitar, novidades, instalar-pwa]
 image: /assets/images/v018/pwa.svg
 image_alt: "O novo botão Instalar e as possibilidades de uma PWA."
+image_width: 960
+image_height: 540
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v018/pwa.svg' | relative_url }}" alt="O novo botão Instalar e as possibilidades de uma PWA." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>

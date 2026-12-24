@@ -7,6 +7,8 @@ description: "Por que o formato regional deve acompanhar registros, relatórios,
 tags: [orbitar, v1.19, datas-regionais]
 image: /assets/images/v019/04-datas-regionais.png
 image_alt: "Pôster Relógio solar"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/04-datas-regionais.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/04-datas-regionais.png' | relative_url }}" alt="Pôster Relógio solar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

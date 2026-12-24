@@ -7,6 +7,8 @@ description: "Uma página reúne atividades, eventos, duração e total consolid
 tags: [orbitar, novidades, meu-dia]
 image: /assets/images/v017/day.svg
 image_alt: "Uma página reúne atividades, eventos, duração e total consolidado."
+image_width: 900
+image_height: 480
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/day.svg' | relative_url }}" alt="Uma página reúne atividades, eventos, duração e total consolidado." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>

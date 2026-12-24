@@ -55,3 +55,9 @@ Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por 
 - Capas e fotografias contidas nas colunas; altura uniforme das miniaturas, proporção original preservada e margens responsivas.
 - Imagens de capa dos artigos limitadas em altura, sem alterar ou reduzir os infográficos e prints de conteúdo; 58 artigos preservados.
 - Versões nos URLs de CSS e JavaScript para evitar reaproveitamento de estilos desatualizados.
+
+## v0.1.11 — 2026-12-24
+- Revisão editorial da página inicial: capas verticais em sua proporção original, lado a lado com título e descrição; ilustrações horizontais em largura natural acima do resumo.
+- As 40 imagens de capa passam a declarar largura e altura intrínsecas; miniaturas sem faixas laterais, cortes, esticamento ou altura artificial.
+- Destaque principal e capas da leitura sem molduras horizontais vazias. Duas colunas em telas largas e uma coluna em telas menores.
+- Preservados 58 artigos, imagens, temas e verificador de atualizações.

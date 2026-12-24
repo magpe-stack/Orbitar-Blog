@@ -7,6 +7,8 @@ description: "Backups, atualizações e cuidados para preservar a própria hist�
 tags: [orbitar, novidades, backup-autonomia]
 image: /assets/images/v018/backup.svg
 image_alt: "Backups, atualizações e cuidados para preservar a própria história."
+image_width: 1200
+image_height: 340
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v018/backup.svg' | relative_url }}" alt="Backups, atualizações e cuidados para preservar a própria história." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>

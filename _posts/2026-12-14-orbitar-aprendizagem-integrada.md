@@ -7,6 +7,8 @@ description: "Um exemplo prático de integração entre ações, ferramentas e d
 tags: [orbitar, novidades, aprendizagem-integrada]
 image: /assets/images/v018/xp.svg
 image_alt: "Um exemplo prático de integração entre ações, ferramentas e dados."
+image_width: 1200
+image_height: 340
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v018/xp.svg' | relative_url }}" alt="Um exemplo prático de integração entre ações, ferramentas e dados." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>

@@ -7,6 +7,8 @@ description: "Comparações temporais ajudam a interpretar padrões sem transfor
 tags: [orbitar, novidades, analise]
 image: /assets/images/v017/chart.svg
 image_alt: "Comparações temporais ajudam a interpretar padrões sem transformar números em julgamentos."
+image_width: 900
+image_height: 480
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/chart.svg' | relative_url }}" alt="Comparações temporais ajudam a interpretar padrões sem transformar números em julgamentos." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>

@@ -7,6 +7,8 @@ description: "Como interpretar duração, sobreposição e XP sem inflar resulta
 tags: [orbitar, novidades, tempo-sem-duplicidade]
 image: /assets/images/v018/tempo.svg
 image_alt: "Como interpretar duração, sobreposição e XP sem inflar resultados."
+image_width: 1200
+image_height: 340
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v018/tempo.svg' | relative_url }}" alt="Como interpretar duração, sobreposição e XP sem inflar resultados." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>

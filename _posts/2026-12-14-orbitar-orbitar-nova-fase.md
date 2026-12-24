@@ -7,6 +7,8 @@ description: "Uma visão da evolução recente e dos benefícios de um sistema i
 tags: [orbitar, novidades, orbitar-nova-fase]
 image: /assets/images/v017/galeria.webp
 image_alt: "Uma visão da evolução recente e dos benefícios de um sistema integrado."
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/galeria.webp' | relative_url }}" alt="Uma visão da evolução recente e dos benefícios de um sistema integrado." loading="lazy"><figcaption>Imagem do acervo visual do Orbitar.</figcaption></figure>

@@ -7,6 +7,8 @@ description: "Marcações sem cronômetro passam a guardar o horário real, sem 
 tags: [orbitar, v1.19, meu-dia-horarios]
 image: /assets/images/v019/13-meu-dia-horarios.png
 image_alt: "Tempo fragmentado, pôster da sala Tempo"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/13-meu-dia-horarios.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/13-meu-dia-horarios.png' | relative_url }}" alt="Tempo fragmentado, pôster da sala Tempo" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

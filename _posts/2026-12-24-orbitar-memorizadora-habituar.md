@@ -7,6 +7,8 @@ description: "Vincule um baralho a um hábito existente e utilize esse vínculo 
 tags: [orbitar, v1.19, memorizadora-habituar]
 image: /assets/images/v019/15-memorizadora-habituar.png
 image_alt: "Árvore do conhecimento, obra da Galeria"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/15-memorizadora-habituar.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/15-memorizadora-habituar.png' | relative_url }}" alt="Árvore do conhecimento, obra da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

@@ -7,6 +7,8 @@ description: "Crie um modelo recorrente, visualize a semana, identifique conflit
 tags: [orbitar, v1.19, periodizadora]
 image: /assets/images/v019/18-periodizadora.png
 image_alt: "Esfera armilar, obra da sala Tempo"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/18-periodizadora.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/18-periodizadora.png' | relative_url }}" alt="Esfera armilar, obra da sala Tempo" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

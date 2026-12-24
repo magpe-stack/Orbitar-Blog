@@ -7,6 +7,8 @@ description: "Por que fichas criadas, atualizadas ou concluídas devem aparecer 
 tags: [orbitar, v1.19, orbitar-acoes-integradas]
 image: /assets/images/v019/14-orbitar-acoes-integradas.png
 image_alt: "Sistema planetário, pôster original do acervo"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/14-orbitar-acoes-integradas.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/14-orbitar-acoes-integradas.png' | relative_url }}" alt="Sistema planetário, pôster original do acervo" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

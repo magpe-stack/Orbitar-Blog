@@ -7,6 +7,8 @@ description: "A gamificação preserva o primeiro acesso, mas depois abre automa
 tags: [orbitar, v1.19, gamificacao-identidade]
 image: /assets/images/v019/11-gamificacao-identidade.png
 image_alt: "Avatar masculino 01 do próprio Orbitar"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/11-gamificacao-identidade.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/11-gamificacao-identidade.png' | relative_url }}" alt="Avatar masculino 01 do próprio Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

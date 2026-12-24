@@ -7,6 +7,8 @@ description: "Uma documentação organizada em 26 capítulos para aprender no pr
 tags: [orbitar, novidades, manual-oficial]
 image: /assets/images/v018/ciclo-diario.svg
 image_alt: "Uma documentação organizada em 26 capítulos para aprender no próprio ritmo."
+image_width: 1200
+image_height: 340
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v018/ciclo-diario.svg' | relative_url }}" alt="Uma documentação organizada em 26 capítulos para aprender no próprio ritmo." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>

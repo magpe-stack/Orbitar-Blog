@@ -7,6 +7,8 @@ description: "Entenda por que abrir um painel lateral ou ampliar o zoom não dev
 tags: [orbitar, v1.19, desktop-copilot]
 image: /assets/images/v019/09-desktop-copilot.png
 image_alt: "Metrópole, pôster da sala Futuros"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/09-desktop-copilot.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/09-desktop-copilot.png' | relative_url }}" alt="Metrópole, pôster da sala Futuros" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

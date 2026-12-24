@@ -7,6 +7,8 @@ description: "Pausas automáticas, recuperação e concentração sustentável."
 tags: [orbitar, novidades, pausas-inteligentes]
 image: /assets/images/v018/pausas.svg
 image_alt: "Pausas automáticas, recuperação e concentração sustentável."
+image_width: 1200
+image_height: 340
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v018/pausas.svg' | relative_url }}" alt="Pausas automáticas, recuperação e concentração sustentável." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>

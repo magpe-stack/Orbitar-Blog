@@ -7,6 +7,8 @@ description: "Uma conversa mais natural com o assistente, sem confundir leveza c
 tags: [orbitar, v1.19, orbit-humor]
 image: /assets/images/v019/05-orbit-humor.png
 image_alt: "Pôster Androide, do acervo da Galeria"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/05-orbit-humor.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/05-orbit-humor.png' | relative_url }}" alt="Pôster Androide, do acervo da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

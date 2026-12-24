@@ -7,6 +7,8 @@ description: "Como a evolução relaciona as cinco ações temporizadas e evita 
 tags: [orbitar, novidades, xp-tempo]
 image: /assets/images/v017/medalha.webp
 image_alt: "Como a evolução relaciona as cinco ações temporizadas e evita recompensar duas vezes o mesmo intervalo."
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/medalha.webp' | relative_url }}" alt="Como a evolução relaciona as cinco ações temporizadas e evita recompensar duas vezes o mesmo intervalo." loading="lazy"><figcaption>Imagem do acervo do Orbitar.</figcaption></figure>

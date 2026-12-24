@@ -7,6 +7,8 @@ description: "Impressão A4, PDF e documentação da trajetória pessoal."
 tags: [orbitar, novidades, impressao]
 image: /assets/images/v017/print.svg
 image_alt: "Impressão A4, PDF e documentação da trajetória pessoal."
+image_width: 900
+image_height: 480
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/print.svg' | relative_url }}" alt="Impressão A4, PDF e documentação da trajetória pessoal." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>

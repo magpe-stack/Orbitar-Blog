@@ -7,6 +7,8 @@ description: "Como consultar ações ativas e evitar encerrar o aplicativo sem p
 tags: [orbitar, v1.19, protecao-saida]
 image: /assets/images/v019/12-protecao-saida.png
 image_alt: "Bússola, imagem original da Galeria"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/12-protecao-saida.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/12-protecao-saida.png' | relative_url }}" alt="Bússola, imagem original da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

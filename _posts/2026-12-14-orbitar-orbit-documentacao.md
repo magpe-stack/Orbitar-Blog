@@ -7,6 +7,8 @@ description: "Referências oficiais dentro das conversas sobre o aplicativo."
 tags: [orbitar, novidades, orbit-documentacao]
 image: /assets/images/v017/orbit.svg
 image_alt: "Referências oficiais dentro das conversas sobre o aplicativo."
+image_width: 900
+image_height: 480
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/orbit.svg' | relative_url }}" alt="Referências oficiais dentro das conversas sobre o aplicativo." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>

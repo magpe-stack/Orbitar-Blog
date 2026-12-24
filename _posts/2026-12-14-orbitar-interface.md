@@ -7,6 +7,8 @@ description: "O refinamento cotidiano conecta aparência, persistência e navega
 tags: [orbitar, novidades, interface]
 image: /assets/images/v017/theme.svg
 image_alt: "O refinamento cotidiano conecta aparência, persistência e navegação."
+image_width: 900
+image_height: 480
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/theme.svg' | relative_url }}" alt="O refinamento cotidiano conecta aparência, persistência e navegação." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>

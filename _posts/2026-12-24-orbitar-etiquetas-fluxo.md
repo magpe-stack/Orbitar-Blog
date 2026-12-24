@@ -7,6 +7,8 @@ description: "A classificação ganhou gerenciamento próprio e criação direta
 tags: [orbitar, v1.19, etiquetas-fluxo]
 image: /assets/images/v019/06-etiquetas-fluxo.png
 image_alt: "Anéis entrelaçados, do acervo visual da Galeria"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/06-etiquetas-fluxo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/06-etiquetas-fluxo.png' | relative_url }}" alt="Anéis entrelaçados, do acervo visual da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

@@ -7,6 +7,8 @@ description: "O Orbitar abandona estimativas em minutos em fichas de execução 
 tags: [orbitar, v1.19, tempo-real]
 image: /assets/images/v019/02-tempo-real.png
 image_alt: "Pôster Ampulheta cósmica"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/02-tempo-real.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/02-tempo-real.png' | relative_url }}" alt="Pôster Ampulheta cósmica" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

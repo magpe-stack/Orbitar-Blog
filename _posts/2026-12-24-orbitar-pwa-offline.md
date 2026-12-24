@@ -7,6 +7,8 @@ description: "Como a v1.19.51 melhora a abertura offline e o que ainda depende d
 tags: [orbitar, v1.19, pwa-offline]
 image: /assets/images/v019/10-pwa-offline.png
 image_alt: "Mundo glacial, pôster da Galeria"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/10-pwa-offline.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/10-pwa-offline.png' | relative_url }}" alt="Mundo glacial, pôster da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

@@ -7,6 +7,8 @@ description: "Aprenda a distinguir realizações, metas e tempo efetivo nas fich
 tags: [orbitar, v1.19, habitos-controle-claro]
 image: /assets/images/v019/03-habitos-controle-claro.png
 image_alt: "Girassóis do acervo visual da Galeria"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/03-habitos-controle-claro.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/03-habitos-controle-claro.png' | relative_url }}" alt="Girassóis do acervo visual da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

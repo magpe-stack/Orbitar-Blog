@@ -7,6 +7,8 @@ description: "Como escolher o status de cada ideia, distinguir fases e transform
 tags: [orbitar, v1.19, capturar-semaforo]
 image: /assets/images/v019/01-capturar-semaforo.png
 image_alt: "Pôster Pensamento, da Galeria do Orbitar"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/01-capturar-semaforo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/01-capturar-semaforo.png' | relative_url }}" alt="Pôster Pensamento, da Galeria do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

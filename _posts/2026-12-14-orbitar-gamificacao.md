@@ -7,6 +7,8 @@ description: "Galeria, Identidade e Loja transformam dedicação em uma experiê
 tags: [orbitar, novidades, gamificacao]
 image: /assets/images/v017/galeria.webp
 image_alt: "Galeria, Identidade e Loja transformam dedicação em uma experiência opcional de descoberta."
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/galeria.webp' | relative_url }}" alt="Galeria, Identidade e Loja transformam dedicação em uma experiência opcional de descoberta." loading="lazy"><figcaption>Imagem do acervo do Orbitar.</figcaption></figure>

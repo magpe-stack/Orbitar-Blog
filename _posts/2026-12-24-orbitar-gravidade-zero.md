@@ -7,6 +7,8 @@ description: "Uma página visual, movimento ajustável e cores de status para en
 tags: [orbitar, v1.19, gravidade-zero]
 image: /assets/images/v019/19-gravidade-zero.png
 image_alt: "Planeta anelado, do acervo cósmico do Orbitar"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/19-gravidade-zero.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/19-gravidade-zero.png' | relative_url }}" alt="Planeta anelado, do acervo cósmico do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

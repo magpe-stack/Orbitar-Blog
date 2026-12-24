@@ -7,6 +7,8 @@ description: "Como recolher fichas individualmente, abrir todas e manter as core
 tags: [orbitar, v1.19, fichas-retrateis]
 image: /assets/images/v019/07-fichas-retrateis.png
 image_alt: "Corredor cúbico, obra de geometria do Orbitar"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/07-fichas-retrateis.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/07-fichas-retrateis.png' | relative_url }}" alt="Corredor cúbico, obra de geometria do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

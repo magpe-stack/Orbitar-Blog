@@ -7,6 +7,8 @@ description: "Hábitos livres de 24 horas permitem registrar ocorrências variá
 tags: [orbitar, v1.19, habito-dia]
 image: /assets/images/v019/08-habito-dia.png
 image_alt: "Ciclos da vida, da sala Tempo da Galeria"
+image_width: 600
+image_height: 800
 ---
 
 <figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/08-habito-dia.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/08-habito-dia.png' | relative_url }}" alt="Ciclos da vida, da sala Tempo da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>

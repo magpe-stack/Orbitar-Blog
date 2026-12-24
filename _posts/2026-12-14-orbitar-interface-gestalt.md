@@ -7,6 +7,8 @@ description: "A evolução visual das ações e a redução de atritos na rotina
 tags: [orbitar, novidades, interface-gestalt]
 image: /assets/images/v018/acoes.svg
 image_alt: "A evolução visual das ações e a redução de atritos na rotina."
+image_width: 1200
+image_height: 340
 ---
 
 <figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v018/acoes.svg' | relative_url }}" alt="A evolução visual das ações e a redução de atritos na rotina." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
