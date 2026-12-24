@@ -5,14 +5,16 @@ date: 2026-12-14 20:12:00 -0300
 category: Novidades
 description: "A evolução visual das ações e a redução de atritos na rotina."
 tags: [orbitar, novidades, interface-gestalt]
-image: /assets/images/v018/acoes.svg
-image_alt: "A evolução visual das ações e a redução de atritos na rotina."
-image_width: 1200
-image_height: 340
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-interface-gestalt.png"
+image_alt: "Pureza — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Um aplicativo de organização pode acabar criando mais trabalho se cada operação exigir descobrir onde estão seus controles. Nas versões 1.18.54 a 1.18.61, o Orbitar recebeu refinamentos de composição visual nas áreas de ação, buscando aproximar elementos relacionados e tornar mais previsível a leitura das telas.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v018/acoes.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v018/acoes.svg' | relative_url }}" alt="A evolução visual das ações e a redução de atritos na rotina." loading="lazy" width="1200" height="340"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## Organização visual como linguagem
 

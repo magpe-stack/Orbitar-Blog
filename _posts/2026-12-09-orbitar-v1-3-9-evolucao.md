@@ -6,13 +6,16 @@ category: Novidades
 description: Da navegação por cores às atualizações integradas, conheça a evolução do Orbitar entre as versões 1.3.3 e 1.3.9.
 tags: [orbitar, navegação, interface, atualizações, aparência]
 featured: false
-image_include: "illustrations/v139/capa.svg"
-image_width: 900
-image_height: 440
-image_alt: "Ilustração editorial do Orbitar 1.3.9"
+image: "/assets/images/capas-editoriais/orbitar-v1-3-9-evolucao.png"
+image_alt: "Ascensão — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Uma ferramenta de organização pessoal não precisa exigir atenção constante à própria interface. Seu papel é oferecer um ambiente em que possamos compreender nossos compromissos, reconhecer nossos hábitos e acompanhar nossa trajetória. É com essa perspectiva que o Orbitar chega à versão 1.3.9.
+
+<figure class="editorial-figure media-landscape" role="img" aria-label="Ilustração editorial do Orbitar 1.3.9">{% include illustrations/v139/capa.svg %}</figure>
 
 Desde a última publicação, dedicada aos atalhos do menu Arquivo na versão 1.3.2, sete incrementos transformaram a maneira de navegar, personalizar e atualizar o aplicativo. São mudanças que procuram reduzir interrupções e dar mais significado aos elementos visuais, sem abandonar a simplicidade da proposta original.
 

@@ -5,14 +5,16 @@ date: 2026-12-14 20:15:00 -0300
 category: Inteligência
 description: "Referências oficiais dentro das conversas sobre o aplicativo."
 tags: [orbitar, novidades, orbit-documentacao]
-image: /assets/images/v017/orbit.svg
-image_alt: "Referências oficiais dentro das conversas sobre o aplicativo."
-image_width: 900
-image_height: 480
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-orbit-documentacao.png"
+image_alt: "Mente cósmica — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Uma resposta de inteligência artificial pode ser útil e ainda assim estar incompleta. Quando a pergunta envolve um software em evolução, a possibilidade de consultar sua documentação é particularmente valiosa. A versão 1.19.34 introduziu uma integração documental específica nas conversas do Orbit.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v017/orbit.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v017/orbit.svg' | relative_url }}" alt="Referências oficiais dentro das conversas sobre o aplicativo." loading="lazy" width="900" height="480"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## Dois caminhos para conferir a resposta
 

@@ -68,3 +68,10 @@ Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por 
 - Reutilização das ilustrações existentes de mais dez artigos antigos, com metadados de proporção; os oito artigos originalmente sem ilustração mantêm o formato textual.
 - Imagens internas, capturas e diagramas sem molduras artificiais ou corte; dimensões intrínsecas registradas nas imagens de arquivo e links para ampliação.
 - Página Sobre alinhada à coluna de leitura; conteúdo, legendas, imagens, oito temas e atualizador preservados.
+
+## v0.1.13 — 2026-12-24
+- 38 novas capas editoriais provenientes do acervo artístico original do Orbitar, selecionadas individualmente para os artigos antigos.
+- 58 capas distintas em 600 × 800 px (3:4), com o mesmo cartão vertical nas listagens, categorias e recomendações. As 20 capas recentes permanecem intactas.
+- As 30 capas anteriores dos artigos antigos (incluindo os 27 diagramas e ilustrações horizontais) voltam ao corpo dos textos correspondentes, com suas legendas e proporções originais.
+- Os oito artigos antigos anteriormente sem capa também recebem ilustrações verticais. Nenhum artigo, recurso visual ou conteúdo excluído.
+- Modelo horizontal removido da listagem; manutenção da navegação, temas e sistema de atualizações.

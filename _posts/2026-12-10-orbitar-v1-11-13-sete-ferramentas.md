@@ -6,14 +6,16 @@ category: Novidades
 description: Da organização financeira ao estudo e às conversões, uma evolução que reúne sete ferramentas, identidade visual e continuidade do trabalho.
 tags: [orbitar, ferramentas, planejamento, estudo, persistência, temas]
 featured: true
-image_include: "illustrations/v11113/capa.svg"
-image_width: 720
-image_height: 340
-image_alt: "Sete ferramentas em órbita"
-image_caption: "As sete ferramentas orbitam um mesmo ambiente de trabalho."
+image: "/assets/images/capas-editoriais/orbitar-v1-11-13-sete-ferramentas.png"
+image_alt: "Teia cósmica — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 No artigo anterior, o Orbitar chegava à versão 1.6.6 com a possibilidade de desenhar mapas mentais. Desde então, o aplicativo ganhou quatro novas ferramentas e passou por uma revisão de sua identidade visual e da maneira como guarda o trabalho em andamento. A versão 1.11.13 encerra esse ciclo de desenvolvimento com uma proposta: reunir diferentes formas de pensar, calcular, planejar e aprender sem fragmentar a organização pessoal.
+
+<figure class="editorial-figure media-landscape">{% include illustrations/v11113/capa.svg %}<figcaption>As sete ferramentas orbitam um mesmo ambiente de trabalho.</figcaption></figure>
 
 As imagens deste artigo são ilustrações vetoriais originais, não capturas de tela. Os exemplos são fictícios e as ilustrações acompanham a aparência do blog.
 

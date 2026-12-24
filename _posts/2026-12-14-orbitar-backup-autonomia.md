@@ -5,14 +5,16 @@ date: 2026-12-14 20:17:00 -0300
 category: Privacidade
 description: "Backups, atualizações e cuidados para preservar a própria história."
 tags: [orbitar, novidades, backup-autonomia]
-image: /assets/images/v018/backup.svg
-image_alt: "Backups, atualizações e cuidados para preservar a própria história."
-image_width: 1200
-image_height: 340
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-backup-autonomia.png"
+image_alt: "Árvore ancestral — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Uma rotina de organização produz algo que não pode ser reconstruído apenas reinstalando o aplicativo: a história das atividades realizadas. O Orbitar utiliza armazenamento local e oferece mecanismos de exportação e recuperação. A documentação recente reforça a importância de preservar esses registros antes de operações que possam afetá-los.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v018/backup.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v018/backup.svg' | relative_url }}" alt="Backups, atualizações e cuidados para preservar a própria história." loading="lazy" width="1200" height="340"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## Um arquivo que precisa ser cuidado
 

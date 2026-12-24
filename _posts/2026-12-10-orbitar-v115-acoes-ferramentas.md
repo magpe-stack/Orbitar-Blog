@@ -6,14 +6,16 @@ category: Novidades
 description: As versões 1.15.4 e 1.15.5 reduzem escolhas repetitivas sem reescrever a história pessoal.
 tags: [orbitar, ações, ferramentas, preferências]
 featured: true
-image_include: "illustrations/v115/acoes-ferramentas-1.svg"
-image_width: 740
-image_height: 360
-image_alt: "Ilustração conceitual: Ações"
-image_caption: "Escolher antes de agir: padrões para ações e ferramentas — ilustração conceitual, não captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-v115-acoes-ferramentas.png"
+image_alt: "Encruzilhada — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Uma decisão pequena, repetida muitas vezes, pode ocupar uma parcela considerável da atenção. Selecionar a mesma prioridade a cada tarefa ou ajustar sempre a mesma precisão de conversão são exemplos de operações que podem ser simplificadas sem eliminar a liberdade de escolha.
+
+<figure class="editorial-figure media-landscape">{% include illustrations/v115/acoes-ferramentas-1.svg %}<figcaption>Escolher antes de agir: padrões para ações e ferramentas — ilustração conceitual, não captura de tela.</figcaption></figure>
 
 ## Padrões são pontos de partida
 

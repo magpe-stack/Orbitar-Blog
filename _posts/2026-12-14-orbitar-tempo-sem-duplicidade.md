@@ -5,14 +5,16 @@ date: 2026-12-14 20:11:00 -0300
 category: Dados
 description: "Como interpretar duração, sobreposição e XP sem inflar resultados."
 tags: [orbitar, novidades, tempo-sem-duplicidade]
-image: /assets/images/v018/tempo.svg
-image_alt: "Como interpretar duração, sobreposição e XP sem inflar resultados."
-image_width: 1200
-image_height: 340
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-tempo-sem-duplicidade.png"
+image_alt: "Espiral do tempo — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Quando uma pessoa estuda durante uma hora, pode estar cumprindo um hábito, executando uma tarefa e mantendo uma sessão de foco ao mesmo tempo. São três perspectivas sobre uma única hora. Somá-las indiscriminadamente produziria três horas fictícias. O Orbitar procura preservar o significado de cada registro sem multiplicar o tempo consolidado.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v018/tempo.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v018/tempo.svg' | relative_url }}" alt="Como interpretar duração, sobreposição e XP sem inflar resultados." loading="lazy" width="1200" height="340"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## O que os números representam
 

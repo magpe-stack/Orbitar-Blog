@@ -5,14 +5,16 @@ date: 2026-12-14 20:16:00 -0300
 category: Novidades
 description: "O novo botão Instalar e as possibilidades de uma PWA."
 tags: [orbitar, novidades, instalar-pwa]
-image: /assets/images/v018/pwa.svg
-image_alt: "O novo botão Instalar e as possibilidades de uma PWA."
-image_width: 960
-image_height: 540
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-instalar-pwa.png"
+image_alt: "Explorador — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Abrir o navegador, localizar uma aba e encontrar um aplicativo entre várias páginas pode parecer uma pequena tarefa. Repetida diariamente, ela se torna um atrito. A versão 1.19.38 acrescentou ao menu Sistema a opção Instalar, oferecendo um caminho direto para a instalação do Orbitar como aplicativo web progressivo.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v018/pwa.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v018/pwa.svg' | relative_url }}" alt="O novo botão Instalar e as possibilidades de uma PWA." loading="lazy" width="960" height="540"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## O que é uma PWA?
 

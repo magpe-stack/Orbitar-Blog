@@ -154,3 +154,16 @@ nav .nav-update:hover{background:var(--c2)}
 @media(max-width:420px){
   .reading .editorial-figure.media-pair{gap:9px}
 }
+
+/* v0.1.13 — todas as capas do catálogo usam o padrão editorial vertical 3:4. */
+.articles .article-card--portrait{grid-template-columns:minmax(0,34%) minmax(0,1fr)}
+.article-card--portrait .article-thumb img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}
+@media(max-width:900px){
+  .articles .article-card--portrait{grid-template-columns:minmax(0,min(34%,176px)) minmax(0,1fr)}
+}
+@media(max-width:650px){
+  .articles .article-card--portrait{grid-template-columns:minmax(0,34%) minmax(0,1fr)}
+}
+@media(max-width:360px){
+  .articles .article-card--portrait{grid-template-columns:minmax(0,32%) minmax(0,1fr)}
+}

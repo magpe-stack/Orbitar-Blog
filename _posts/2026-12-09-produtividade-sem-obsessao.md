@@ -6,6 +6,11 @@ description: "Organização pessoal com equilíbrio, limites e espaço para desc
 category: "Produtividade"
 tags: ["produtividade", "equilíbrio"]
 featured: false
+image: "/assets/images/capas-editoriais/produtividade-sem-obsessao.png"
+image_alt: "Serenidade — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Ferramentas de produtividade podem facilitar a organização, mas também podem alimentar uma expectativa pouco realista: a de que todo momento precisa produzir um resultado mensurável. Quando isso acontece, uma lista de tarefas deixa de ser um apoio e passa a funcionar como uma fonte permanente de cobrança.

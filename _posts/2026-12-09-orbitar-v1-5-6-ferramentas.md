@@ -6,13 +6,16 @@ category: Novidades
 description: A evolução das ferramentas Calculadora e Datacalc, da versão 1.4.0 à 1.5.6.
 tags: [orbitar, calculadora, datacalc, planejamento, datas]
 featured: false
-image_include: "illustrations/v156/capa.svg"
-image_width: 1200
-image_height: 630
-image_alt: "Calculadora e Datacalc"
+image: "/assets/images/capas-editoriais/orbitar-v1-5-6-ferramentas.png"
+image_alt: "Fractal de Mandelbrot — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Organizar a vida envolve mais do que registrar compromissos. Frequentemente precisamos fazer pequenas contas, descobrir quando termina um período, comparar datas ou transformar um prazo em uma tarefa. Desde a publicação sobre a versão 1.3.9, o Orbitar passou a reunir duas ferramentas destinadas a essas necessidades: a Calculadora e a Datacalc.
+
+<figure class="editorial-figure media-landscape" role="img" aria-label="Calculadora e Datacalc">{% include illustrations/v156/capa.svg %}</figure>
 
 ## Uma calculadora dentro do ambiente de trabalho
 

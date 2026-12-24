@@ -6,6 +6,11 @@ description: "Uma nova maneira de compreender o tempo e nossa trajetória em tor
 category: "Filosofia orbital"
 tags: ["filosofia", "tempo"]
 featured: true
+image: "/assets/images/capas-editoriais/a-vida-nao-e-uma-linha-reta.png"
+image_alt: "Espiral fractal — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Estamos acostumados a representar o progresso como uma linha que aponta para a frente. Definimos um objetivo, estabelecemos etapas e esperamos que cada dia nos aproxime do resultado. Essa imagem pode ser útil, mas deixa de fora uma parte importante da experiência humana: os retornos, as pausas e as mudanças de direção.

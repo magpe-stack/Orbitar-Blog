@@ -6,14 +6,16 @@ category: Novidades
 description: Das tarefas e hábitos às descobertas pessoais, a série 1.12 transforma registros em oportunidades de reflexão, enquanto a série 1.13 fortalece a continuidade do trabalho.
 tags: [orbitar, autoconhecimento, hábitos, dados, privacidade]
 featured: true
-image_include: "illustrations/v112/capa.svg"
-image_width: 740
-image_height: 360
-image_alt: "Ciclo de observação, reflexão e ação"
-image_caption: "Observar, compreender e agir: um ciclo de aprendizagem pessoal."
+image: "/assets/images/capas-editoriais/orbitar-v1-12-autoconhecimento.png"
+image_alt: "Portal interior — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Até a versão 1.11.13, o Orbitar havia ampliado os instrumentos disponíveis para organizar a vida. A série 1.12 acrescenta uma pergunta diferente: o que podemos aprender sobre nós mesmos a partir do que fazemos? Não basta reunir tarefas, hábitos e projetos. Também é possível observar como essas atividades se distribuem no tempo e quais mudanças merecem nossa atenção.
+
+<figure class="editorial-figure media-landscape">{% include illustrations/v112/capa.svg %}<figcaption>Observar, compreender e agir: um ciclo de aprendizagem pessoal.</figcaption></figure>
 
 O menu Dados nasce dessa diferença. Enquanto as ferramentas ajudam a realizar atividades, a análise pessoal ajuda a interpretar os registros produzidos por elas. Não é uma inteligência artificial que diagnostica a personalidade, mas um conjunto de cálculos e regras locais que oferece evidências para a reflexão.
 

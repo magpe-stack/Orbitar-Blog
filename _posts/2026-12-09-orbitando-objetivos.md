@@ -6,6 +6,11 @@ description: "A diferença entre chegar a um destino e sustentar uma trajetória
 category: "Filosofia orbital"
 tags: ["objetivos", "hábitos"]
 featured: false
+image: "/assets/images/capas-editoriais/orbitando-objetivos.png"
+image_alt: "Caminho da conquista — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Estabelecer uma meta é uma forma de escolher uma direção. Entretanto, o trabalho cotidiano raramente consiste apenas em alcançar um ponto final. Muitas das coisas que valorizamos, como aprender, cuidar de relações ou desenvolver uma habilidade, exigem atenção continuada mesmo depois de um resultado importante.

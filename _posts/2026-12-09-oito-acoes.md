@@ -6,6 +6,11 @@ description: "Conheça a metodologia e os módulos disponíveis na versão 1.2.1
 category: "Tutoriais"
 tags: ["tutorial", "aplicativo"]
 featured: false
+image: "/assets/images/capas-editoriais/oito-acoes.png"
+image_alt: "Geometria cósmica — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 O Orbitar reúne diferentes formas de organização pessoal em oito ações. Em vez de tratar toda atividade como uma tarefa, o aplicativo oferece espaços específicos para planejar, executar, registrar e revisar o cotidiano. Conhecer essas diferenças ajuda a escolher a ferramenta adequada para cada situação.

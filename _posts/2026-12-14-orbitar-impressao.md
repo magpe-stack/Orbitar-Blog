@@ -5,14 +5,16 @@ date: 2026-12-14 10:08:00 -0300
 category: Novidades
 description: "Impressão A4, PDF e documentação da trajetória pessoal."
 tags: [orbitar, novidades, impressao]
-image: /assets/images/v017/print.svg
-image_alt: "Impressão A4, PDF e documentação da trajetória pessoal."
-image_width: 900
-image_height: 480
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-impressao.png"
+image_alt: "Terra — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 A partir da versão 1.18.38, as páginas de relatórios do menu Dados receberam um controle de impressão. O recurso utiliza a interface nativa do navegador, que também permite salvar em PDF quando essa opção está disponível.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v017/print.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v017/print.svg' | relative_url }}" alt="Impressão A4, PDF e documentação da trajetória pessoal." loading="lazy" width="900" height="480"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## Uma apresentação própria para papel
 

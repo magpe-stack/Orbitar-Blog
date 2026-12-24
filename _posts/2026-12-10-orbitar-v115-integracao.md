@@ -6,14 +6,16 @@ category: Novidades
 description: O fechamento do ciclo 1.15 reorganiza os menus, centraliza o arquivo e integra as preferências.
 tags: [orbitar, arquivo, atalhos, integração, personalização]
 featured: true
-image_include: "illustrations/v115/integracao-1.svg"
-image_width: 740
-image_height: 360
-image_alt: "Ilustração conceitual: Iniciar"
-image_caption: "Iniciar, arquivar e recomeçar: a maturidade da personalização — ilustração conceitual, não captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-v115-integracao.png"
+image_alt: "Fênix — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Uma interface comunica uma maneira de pensar. Os nomes dos menus não são apenas endereços para encontrar botões: eles ajudam a distinguir ações, instrumentos, registros e escolhas sobre o ambiente. As últimas versões do ciclo 1.15 reorganizam essa linguagem.
+
+<figure class="editorial-figure media-landscape">{% include illustrations/v115/integracao-1.svg %}<figcaption>Iniciar, arquivar e recomeçar: a maturidade da personalização — ilustração conceitual, não captura de tela.</figcaption></figure>
 
 ## Iniciar é diferente de Arquivo
 

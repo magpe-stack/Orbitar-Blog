@@ -6,13 +6,16 @@ category: Novidades
 description: Mapear, janelas recolhíveis, salvamento integrado e compartilhamento em PDF.
 tags: [orbitar, mapear, mapas mentais, pdf, planejamento]
 featured: false
-image_include: "illustrations/v166/mapear.svg"
-image_width: 740
-image_height: 470
-image_alt: "Janela do Mapear com um mapa de planejamento semanal"
+image: "/assets/images/capas-editoriais/orbitar-v1-6-6-mapear.png"
+image_alt: "Conexões neurais — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Uma ideia nem sempre nasce como uma tarefa. Às vezes surge como uma pergunta, um conjunto de possibilidades ou uma relação entre assuntos que ainda não conseguimos explicar em palavras. A série 1.6 do Orbitar acrescenta uma ferramenta para esse momento: **Mapear**.
+
+<figure class="editorial-figure media-landscape" role="img" aria-label="Janela do Mapear com um mapa de planejamento semanal">{% include illustrations/v166/mapear.svg %}</figure>
 
 As imagens deste artigo são reconstruções ilustrativas das interfaces, baseadas no código da versão 1.6.6, com exemplos fictícios de utilização. Elas acompanham a paleta e o modo de aparência do blog; não são capturas de tela do aplicativo em execução.
 

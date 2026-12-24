@@ -2,9 +2,6 @@
 {% assign card_kind = "text" %}
 {% if card_post.image or card_post.image_include %}
   {% assign card_kind = "portrait" %}
-  {% if card_post.image_width and card_post.image_height and card_post.image_width >= card_post.image_height %}
-    {% assign card_kind = "landscape" %}
-  {% endif %}
 {% endif %}
 <article class="article-card article-card--{{ card_kind }}">
   {% if card_post.image or card_post.image_include %}

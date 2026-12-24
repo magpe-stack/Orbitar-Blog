@@ -5,14 +5,16 @@ date: 2026-12-14 10:01:00 -0300
 category: Novidades
 description: "Como a evolução relaciona as cinco ações temporizadas e evita recompensar duas vezes o mesmo intervalo."
 tags: [orbitar, novidades, xp-tempo]
-image: /assets/images/v017/medalha.webp
-image_alt: "Como a evolução relaciona as cinco ações temporizadas e evita recompensar duas vezes o mesmo intervalo."
+image: "/assets/images/capas-editoriais/orbitar-xp-tempo.png"
+image_alt: "Medalha Constância — ilustração do acervo original do Orbitar"
 image_width: 600
 image_height: 800
-image_caption: "Imagem do acervo do Orbitar."
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 O Orbitar passou a tratar o tempo como um recurso compartilhado entre atividades. Focar, Habituar, Fazer, Lançar e Agendar possuem pesos distintos na economia de XP. A ordem de valorização privilegia a concentração, seguida de hábitos, tarefas, lançamentos e compromissos cumpridos.
+
+<figure class="editorial-figure media-portrait"><a href="{{ '/assets/images/v017/medalha.webp' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v017/medalha.webp' | relative_url }}" alt="Como a evolução relaciona as cinco ações temporizadas e evita recompensar duas vezes o mesmo intervalo." loading="lazy" width="600" height="800"></a><figcaption>Imagem do acervo do Orbitar.</figcaption></figure>
 
 ## Um relógio, várias perspectivas
 

@@ -5,14 +5,16 @@ date: 2026-12-14 10:09:00 -0300
 category: Novidades
 description: "O refinamento cotidiano conecta aparência, persistência e navegação."
 tags: [orbitar, novidades, interface]
-image: /assets/images/v017/theme.svg
-image_alt: "O refinamento cotidiano conecta aparência, persistência e navegação."
-image_width: 900
-image_height: 480
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-interface.png"
+image_alt: "Cristais — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 A evolução recente do Orbitar não se resume a grandes funcionalidades. Pequenos ajustes na interface ajudam a tornar o aplicativo mais previsível. Os oito temas em modos claro e escuro continuam orientando a aparência, inclusive a nova tonalidade do total consolidado.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v017/theme.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v017/theme.svg' | relative_url }}" alt="O refinamento cotidiano conecta aparência, persistência e navegação." loading="lazy" width="900" height="480"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## Uma seleção que não cresce indefinidamente
 

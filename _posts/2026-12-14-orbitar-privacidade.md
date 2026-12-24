@@ -5,14 +5,16 @@ date: 2026-12-14 10:03:00 -0300
 category: Novidades
 description: "Cofre de credenciais, consentimento e limites da proteção local."
 tags: [orbitar, novidades, privacidade]
-image: /assets/images/v017/lock.svg
-image_alt: "Cofre de credenciais, consentimento e limites da proteção local."
-image_width: 900
-image_height: 480
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-privacidade.png"
+image_alt: "Guardião celta — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 A evolução do Orbit exigiu uma atenção especial às credenciais e aos dados pessoais. A série 1.18 introduziu um cofre para as chaves dos provedores, com criptografia AES-256-GCM e derivação de chave PBKDF2-SHA256. A senha mestra não é gravada como preferência persistente.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v017/lock.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v017/lock.svg' | relative_url }}" alt="Cofre de credenciais, consentimento e limites da proteção local." loading="lazy" width="900" height="480"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## O que o cofre protege
 

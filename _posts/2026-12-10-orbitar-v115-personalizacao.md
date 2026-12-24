@@ -6,14 +6,16 @@ category: Novidades
 description: A série 1.15 transforma escolhas visuais, regionais e de trabalho em preferências integradas.
 tags: [orbitar, personalização, aparência, interface]
 featured: true
-image_include: "illustrations/v115/personalizacao-1.svg"
-image_width: 740
-image_height: 360
-image_alt: "Ilustração conceitual: Aparência"
-image_caption: "Um ambiente que se adapta: personalizar sem perder a identidade — ilustração conceitual, não captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-v115-personalizacao.png"
+image_alt: "Cristal hexagonal — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Uma ferramenta de organização pessoal não precisa impor a mesma experiência a todas as pessoas. Quem trabalha com muitas janelas tem necessidades diferentes de quem abre o aplicativo apenas para registrar um hábito. A personalização do Orbitar parte dessa diferença: o ambiente pode mudar sem que a história registrada nele precise mudar.
+
+<figure class="editorial-figure media-landscape">{% include illustrations/v115/personalizacao-1.svg %}<figcaption>Um ambiente que se adapta: personalizar sem perder a identidade — ilustração conceitual, não captura de tela.</figcaption></figure>
 
 ## Aparência não é apenas decoração
 

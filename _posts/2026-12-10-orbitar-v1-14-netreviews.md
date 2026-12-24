@@ -6,14 +6,16 @@ category: Novidades
 description: A série 1.14 integra o monitoramento da conexão ao ambiente de trabalho e torna a personalização visual mais imediata.
 tags: [orbitar, netreviews, internet, temas, interface]
 featured: true
-image_include: "illustrations/v114/capa.svg"
-image_width: 740
-image_height: 360
-image_alt: "Rede de destinos conectados"
-image_caption: "Uma rede de destinos conectados ao mesmo ambiente de trabalho."
+image: "/assets/images/capas-editoriais/orbitar-v1-14-netreviews.png"
+image_alt: "Estação orbital — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Uma conexão instável pode interromper uma reunião, atrasar uma pesquisa ou dificultar a comunicação. Nem sempre é fácil perceber se uma demora é um episódio isolado ou parte de um padrão. A série 1.14 do Orbitar integra o NetReviews para tornar essa dimensão do cotidiano digital mais visível.
+
+<figure class="editorial-figure media-landscape">{% include illustrations/v114/capa.svg %}<figcaption>Uma rede de destinos conectados ao mesmo ambiente de trabalho.</figcaption></figure>
 
 Ao contrário das análises pessoais do menu Dados, que interpretam registros de atividades, o NetReviews observa respostas de serviços externos. Trata-se de uma ferramenta de diagnóstico da conexão, não de avaliação do comportamento do usuário.
 

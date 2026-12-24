@@ -5,14 +5,16 @@ date: 2026-12-14 20:18:00 -0300
 category: Métodos
 description: "Um exemplo prático de integração entre ações, ferramentas e dados."
 tags: [orbitar, novidades, aprendizagem-integrada]
-image: /assets/images/v018/xp.svg
-image_alt: "Um exemplo prático de integração entre ações, ferramentas e dados."
-image_width: 1200
-image_height: 340
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-aprendizagem-integrada.png"
+image_alt: "Elixir Aprendizado — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Aprender um idioma exige mais do que acumular materiais. É preciso criar oportunidades de prática, revisar o que foi aprendido e ajustar o percurso quando surgem dificuldades. O Orbitar oferece recursos que podem ser combinados em um método simples, sem exigir que todos sejam utilizados simultaneamente.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v018/xp.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v018/xp.svg' | relative_url }}" alt="Um exemplo prático de integração entre ações, ferramentas e dados." loading="lazy" width="1200" height="340"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## Primeira semana: construir o mapa
 

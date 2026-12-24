@@ -5,14 +5,16 @@ date: 2026-12-14 20:13:00 -0300
 category: Documentação
 description: "Uma documentação organizada em 26 capítulos para aprender no próprio ritmo."
 tags: [orbitar, novidades, manual-oficial]
-image: /assets/images/v018/ciclo-diario.svg
-image_alt: "Uma documentação organizada em 26 capítulos para aprender no próprio ritmo."
-image_width: 1200
-image_height: 340
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-manual-oficial.png"
+image_alt: "Atena — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 A série 1.19 marca uma mudança importante: o conhecimento sobre o Orbitar ganhou uma estrutura documental mais abrangente. O Manual Oficial organiza a apresentação do aplicativo, suas ações, ferramentas, dados, configurações, gamificação, inteligência artificial e boas práticas em 26 capítulos. Existe também uma versão simplificada para orientar os primeiros passos.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v018/ciclo-diario.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v018/ciclo-diario.svg' | relative_url }}" alt="Uma documentação organizada em 26 capítulos para aprender no próprio ritmo." loading="lazy" width="1200" height="340"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## Não é necessário ler tudo de uma vez
 

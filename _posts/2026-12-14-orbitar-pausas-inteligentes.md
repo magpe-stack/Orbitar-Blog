@@ -5,14 +5,16 @@ date: 2026-12-14 20:10:00 -0300
 category: Produtividade
 description: "Pausas automáticas, recuperação e concentração sustentável."
 tags: [orbitar, novidades, pausas-inteligentes]
-image: /assets/images/v018/pausas.svg
-image_alt: "Pausas automáticas, recuperação e concentração sustentável."
-image_width: 1200
-image_height: 340
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-pausas-inteligentes.png"
+image_alt: "Lago sereno — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Uma agenda cheia não é necessariamente uma agenda bem vivida. Desde a série 1.18.45, o Orbitar passou a tratar o intervalo entre sessões de concentração como parte explícita da experiência de trabalho. A novidade não é simplesmente um relógio a mais: é a possibilidade de distinguir o esforço da recuperação.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v018/pausas.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v018/pausas.svg' | relative_url }}" alt="Pausas automáticas, recuperação e concentração sustentável." loading="lazy" width="1200" height="340"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## Um intervalo com começo e fim
 

@@ -5,14 +5,16 @@ date: 2026-12-14 10:05:00 -0300
 category: Novidades
 description: "Cartões clicáveis, semáforo de estados e acesso às atividades."
 tags: [orbitar, novidades, controle-orbital]
-image: /assets/images/v017/traffic.svg
-image_alt: "Cartões clicáveis, semáforo de estados e acesso às atividades."
-image_width: 900
-image_height: 480
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-controle-orbital.png"
+image_alt: "Navegação celeste — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 A representação orbital deixou de ser apenas uma forma de consultar o passado e o futuro. Nas versões 1.18.29 a 1.18.44, os cartões passaram a funcionar como atalhos para os controles das atividades. A intenção é reduzir a distância entre observar uma tarefa e agir sobre ela.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v017/traffic.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v017/traffic.svg' | relative_url }}" alt="Cartões clicáveis, semáforo de estados e acesso às atividades." loading="lazy" width="900" height="480"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## A linguagem do semáforo
 

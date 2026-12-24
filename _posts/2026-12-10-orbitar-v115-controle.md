@@ -6,14 +6,16 @@ category: Novidades
 description: Notificações, backups e acessibilidade passam a oferecer controles mais explícitos ao usuário.
 tags: [orbitar, privacidade, armazenamento, notificações, acessibilidade]
 featured: true
-image_include: "illustrations/v115/controle-1.svg"
-image_width: 740
-image_height: 360
-image_alt: "Ilustração conceitual: Lembretes"
-image_caption: "A autonomia dos dados: lembretes, armazenamento e privacidade — ilustração conceitual, não captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-v115-controle.png"
+image_alt: "Equilíbrio — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Organizar a vida envolve informações que podem ser íntimas: compromissos, projetos, avaliações e planos. Uma ferramenta pessoal precisa oferecer não apenas meios de registrar essas informações, mas também escolhas sobre quando elas aparecem e como são transportadas.
+
+<figure class="editorial-figure media-landscape">{% include illustrations/v115/controle-1.svg %}<figcaption>A autonomia dos dados: lembretes, armazenamento e privacidade — ilustração conceitual, não captura de tela.</figcaption></figure>
 
 ## Lembrar sem expor
 

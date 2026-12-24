@@ -5,14 +5,16 @@ date: 2026-12-14 10:04:00 -0300
 category: Novidades
 description: "Horários múltiplos, confirmações simples e duração por sessão."
 tags: [orbitar, novidades, habitos]
-image: /assets/images/v017/habit.svg
-image_alt: "Horários múltiplos, confirmações simples e duração por sessão."
-image_width: 900
-image_height: 480
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-habitos.png"
+image_alt: "Ouroboros — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Nem todo hábito possui a mesma estrutura. Ler por vinte minutos é diferente de confirmar uma ação pontual. A reformulação de Habituar nas versões 1.18.26 a 1.18.31 procurou representar essa diferença sem multiplicar cadastros.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v017/habit.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v017/habit.svg' | relative_url }}" alt="Horários múltiplos, confirmações simples e duração por sessão." loading="lazy" width="900" height="480"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## Livre ou programado
 

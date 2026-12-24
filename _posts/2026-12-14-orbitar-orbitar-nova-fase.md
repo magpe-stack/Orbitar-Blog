@@ -5,14 +5,16 @@ date: 2026-12-14 20:19:00 -0300
 category: Novidades
 description: "Uma visão da evolução recente e dos benefícios de um sistema integrado."
 tags: [orbitar, novidades, orbitar-nova-fase]
-image: /assets/images/v017/galeria.webp
-image_alt: "Uma visão da evolução recente e dos benefícios de um sistema integrado."
+image: "/assets/images/capas-editoriais/orbitar-orbitar-nova-fase.png"
+image_alt: "Supernova — ilustração do acervo original do Orbitar"
 image_width: 600
 image_height: 800
-image_caption: "Imagem do acervo visual do Orbitar."
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 O Orbitar nasceu como uma proposta de organizar atividades em torno do tempo. A evolução recente, da série 1.18.45 até a 1.19.38, amplia essa proposta com refinamentos de concentração, documentação, assistência e acesso. O objetivo não é fazer o usuário preencher mais campos, mas oferecer caminhos para transformar registros em decisões.
+
+<figure class="editorial-figure media-portrait"><a href="{{ '/assets/images/v017/galeria.webp' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v017/galeria.webp' | relative_url }}" alt="Uma visão da evolução recente e dos benefícios de um sistema integrado." loading="lazy" width="600" height="800"></a><figcaption>Imagem do acervo visual do Orbitar.</figcaption></figure>
 
 ## Três dimensões da evolução
 

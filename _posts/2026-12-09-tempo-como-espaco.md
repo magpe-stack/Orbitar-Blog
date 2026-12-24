@@ -6,6 +6,11 @@ description: "Passado, presente e futuro como referências para escolhas conscie
 category: "Filosofia orbital"
 tags: ["tempo", "planejamento"]
 featured: false
+image: "/assets/images/capas-editoriais/tempo-como-espaco.png"
+image_alt: "Portal temporal — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 Uma agenda costuma apresentar o tempo como uma sequência de compromissos. Uma lista de tarefas, por sua vez, concentra nossa atenção no que ainda falta fazer. Ambas são úteis, mas nenhuma delas, isoladamente, oferece uma visão completa da relação entre nossas decisões e nossa trajetória.

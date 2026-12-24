@@ -5,14 +5,16 @@ date: 2026-12-14 10:02:00 -0300
 category: Novidades
 description: "A reconstrução do personagem, suas expressões e os balões de conversa."
 tags: [orbitar, novidades, orbit]
-image: /assets/images/v017/orbit.svg
-image_alt: "A reconstrução do personagem, suas expressões e os balões de conversa."
-image_width: 900
-image_height: 480
-image_caption: "Ilustração editorial conceitual; não é captura de tela."
+image: "/assets/images/capas-editoriais/orbitar-orbit.png"
+image_alt: "Reator quântico — ilustração do acervo original do Orbitar"
+image_width: 600
+image_height: 800
+image_caption: "Ilustração artística do acervo original do Orbitar. Não é uma captura de tela."
 ---
 
 O Orbit mudou de forma ao longo das séries 1.16 e 1.17. A primeira etapa incorporou conhecimento institucional sobre o aplicativo e adaptadores para provedores de inteligência artificial. A experiência evoluiu de uma janela de conversa para um personagem diretamente sobre a interface.
+
+<figure class="editorial-figure media-landscape"><a href="{{ '/assets/images/v017/orbit.svg' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v017/orbit.svg' | relative_url }}" alt="A reconstrução do personagem, suas expressões e os balões de conversa." loading="lazy" width="900" height="480"></a><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 ## Uma cabeça que acompanha o espaço de trabalho
 
