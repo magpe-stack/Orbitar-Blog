@@ -9,7 +9,7 @@ image: /assets/images/v019/01-capturar-semaforo.png
 image_alt: "Pôster Pensamento, da Galeria do Orbitar"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/01-capturar-semaforo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/01-capturar-semaforo.png' | relative_url }}" alt="Pôster Pensamento, da Galeria do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/01-capturar-semaforo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/01-capturar-semaforo.png' | relative_url }}" alt="Pôster Pensamento, da Galeria do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Uma ideia surge durante uma reunião, enquanto lemos ou quando estamos prestes a iniciar outra tarefa. Se não houver um lugar para guardá-la, ela pode interromper o que estamos fazendo. Se todas as ideias forem transformadas imediatamente em tarefas, o resultado pode ser uma lista de obrigações que nunca desejamos assumir. **Capturar**, no Orbitar, existe para separar a inspiração da decisão — e o semáforo manual, aperfeiçoado na v1.19.39, torna essa separação mais visível.
 

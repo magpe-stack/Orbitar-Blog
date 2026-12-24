@@ -9,7 +9,7 @@ image: /assets/images/v019/12-protecao-saida.png
 image_alt: "Bússola, imagem original da Galeria"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/12-protecao-saida.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/12-protecao-saida.png' | relative_url }}" alt="Bússola, imagem original da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/12-protecao-saida.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/12-protecao-saida.png' | relative_url }}" alt="Bússola, imagem original da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Você inicia uma tarefa, trabalha durante algum tempo, alterna para outro programa e, ao terminar o expediente, fecha a janela. Só depois percebe que o cronômetro do Orbitar ainda estava em andamento. O registro de uma atividade é especialmente importante quando o tempo influencia relatórios e a gamificação.
 

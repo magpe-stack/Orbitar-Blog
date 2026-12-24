@@ -9,7 +9,7 @@ image: /assets/images/v017/medalha.webp
 image_alt: "Como a evolução relaciona as cinco ações temporizadas e evita recompensar duas vezes o mesmo intervalo."
 ---
 
-<figure class="editorial-figure"><img src="{{ '/assets/images/v017/medalha.webp' | relative_url }}" alt="Como a evolução relaciona as cinco ações temporizadas e evita recompensar duas vezes o mesmo intervalo." loading="lazy"><figcaption>Imagem do acervo do Orbitar.</figcaption></figure>
+<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/medalha.webp' | relative_url }}" alt="Como a evolução relaciona as cinco ações temporizadas e evita recompensar duas vezes o mesmo intervalo." loading="lazy"><figcaption>Imagem do acervo do Orbitar.</figcaption></figure>
 
 O Orbitar passou a tratar o tempo como um recurso compartilhado entre atividades. Focar, Habituar, Fazer, Lançar e Agendar possuem pesos distintos na economia de XP. A ordem de valorização privilegia a concentração, seguida de hábitos, tarefas, lançamentos e compromissos cumpridos.
 

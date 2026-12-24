@@ -9,7 +9,7 @@ image: /assets/images/v019/16-confirmacoes.png
 image_alt: "Superação, da sala Consciência na Galeria"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/16-confirmacoes.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/16-confirmacoes.png' | relative_url }}" alt="Superação, da sala Consciência na Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/16-confirmacoes.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/16-confirmacoes.png' | relative_url }}" alt="Superação, da sala Consciência na Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Uma das frustrações mais comuns em programas é clicar num botão e não saber se a operação realmente aconteceu. Em uma ficha de hábito, por exemplo, a marcação pode aumentar um total na própria interface; mas, se o usuário não notar a diferença, talvez clique novamente e registre duas ocorrências sem intenção. A v1.19.61 introduziu confirmações de ações para reduzir essa ambiguidade.
 

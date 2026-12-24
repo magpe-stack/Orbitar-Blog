@@ -9,7 +9,7 @@ image: /assets/images/v019/06-etiquetas-fluxo.png
 image_alt: "Anéis entrelaçados, do acervo visual da Galeria"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/06-etiquetas-fluxo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/06-etiquetas-fluxo.png' | relative_url }}" alt="Anéis entrelaçados, do acervo visual da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/06-etiquetas-fluxo.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/06-etiquetas-fluxo.png' | relative_url }}" alt="Anéis entrelaçados, do acervo visual da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Uma etiqueta não é uma ação. Ela representa um assunto que pode atravessar várias atividades: Estudos, Trabalho, Família, Projetos ou qualquer classificação que faça sentido. Antes da série de versões 1.19.46 a 1.19.58, manter todas as etiquetas permanentemente na barra lateral de ações competia com o espaço destinado à navegação. As mudanças reorganizaram esse fluxo.
 

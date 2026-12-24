@@ -9,7 +9,7 @@ image: /assets/images/v019/18-periodizadora.png
 image_alt: "Esfera armilar, obra da sala Tempo"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/18-periodizadora.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/18-periodizadora.png' | relative_url }}" alt="Esfera armilar, obra da sala Tempo" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/18-periodizadora.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/18-periodizadora.png' | relative_url }}" alt="Esfera armilar, obra da sala Tempo" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Quem frequenta uma escola, uma universidade, uma oficina ou participa de reuniões recorrentes costuma lidar com horários que se repetem em determinados dias. Cadastrar uma aula de português manualmente para cada segunda-feira é trabalhoso. Copiar várias atividades para o calendário também pode gerar duplicações e esquecer intervalos. Na v1.19.64, o Orbitar recebeu uma nova ferramenta: **Periodizadora**.
 

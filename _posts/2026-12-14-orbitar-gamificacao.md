@@ -9,7 +9,7 @@ image: /assets/images/v017/galeria.webp
 image_alt: "Galeria, Identidade e Loja transformam dedicação em uma experiência opcional de descoberta."
 ---
 
-<figure class="editorial-figure"><img src="{{ '/assets/images/v017/galeria.webp' | relative_url }}" alt="Galeria, Identidade e Loja transformam dedicação em uma experiência opcional de descoberta." loading="lazy"><figcaption>Imagem do acervo do Orbitar.</figcaption></figure>
+<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/galeria.webp' | relative_url }}" alt="Galeria, Identidade e Loja transformam dedicação em uma experiência opcional de descoberta." loading="lazy"><figcaption>Imagem do acervo do Orbitar.</figcaption></figure>
 <figure class="editorial-figure"><img src="{{ '/assets/images/v017/elixir.webp' | relative_url }}" alt="Elixir de foco do acervo"><img src="{{ '/assets/images/v017/avatar.webp' | relative_url }}" alt="Avatar do acervo"><figcaption>Objetos e identidade visual do acervo original.</figcaption></figure>
 
 A série 1.16 introduziu uma dimensão lúdica ao Orbitar. A proposta não é transformar cada obrigação em competição, mas oferecer uma representação simbólica da dedicação. Quem prefere uma ferramenta estritamente funcional pode manter a gamificação desativada.

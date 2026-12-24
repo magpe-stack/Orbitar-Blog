@@ -9,7 +9,7 @@ image: /assets/images/v019/07-fichas-retrateis.png
 image_alt: "Corredor cúbico, obra de geometria do Orbitar"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/07-fichas-retrateis.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/07-fichas-retrateis.png' | relative_url }}" alt="Corredor cúbico, obra de geometria do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/07-fichas-retrateis.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/07-fichas-retrateis.png' | relative_url }}" alt="Corredor cúbico, obra de geometria do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Quando existem dezenas de tarefas e hábitos, apresentar todos os cronômetros, históricos, campos e botões ao mesmo tempo pode exigir muitos deslocamentos pela tela. A tarefa mais simples passa a ser procurar o título certo. Entre as versões 1.19.47, 1.19.48 e 1.19.60, o Orbitar adotou fichas e cartões retráteis, com controle individual e coletivo.
 

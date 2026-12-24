@@ -9,7 +9,7 @@ image: /assets/images/v019/15-memorizadora-habituar.png
 image_alt: "Árvore do conhecimento, obra da Galeria"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/15-memorizadora-habituar.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/15-memorizadora-habituar.png' | relative_url }}" alt="Árvore do conhecimento, obra da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/15-memorizadora-habituar.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/15-memorizadora-habituar.png' | relative_url }}" alt="Árvore do conhecimento, obra da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Memorizar não é simplesmente acumular cartões. O benefício da Memorizadora aparece quando ela é usada para recuperar informações da memória, reconhecer lacunas e revisitar aquilo que ainda precisa de prática. No entanto, criar um baralho de palavras e manter um hábito de estudo à parte nem sempre é conveniente: toda sessão pode exigir encontrar manualmente a atividade correspondente.
 

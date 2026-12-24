@@ -9,7 +9,7 @@ image: /assets/images/v019/03-habitos-controle-claro.png
 image_alt: "Girassóis do acervo visual da Galeria"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/03-habitos-controle-claro.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/03-habitos-controle-claro.png' | relative_url }}" alt="Girassóis do acervo visual da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/03-habitos-controle-claro.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/03-habitos-controle-claro.png' | relative_url }}" alt="Girassóis do acervo visual da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Abrir uma ficha de hábito e encontrar um número sem explicação pode gerar uma dúvida legítima: esse número indica sessões realizadas, a meta do dia ou minutos? A evolução da v1.19.42 concentrou-se em tornar esses controles mais claros e legíveis. O objetivo é que uma marcação represente algo que você compreende, em vez de exigir que adivinhe o significado de um campo.
 

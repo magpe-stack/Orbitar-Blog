@@ -9,7 +9,7 @@ image: /assets/images/v019/04-datas-regionais.png
 image_alt: "Pôster Relógio solar"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/04-datas-regionais.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/04-datas-regionais.png' | relative_url }}" alt="Pôster Relógio solar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/04-datas-regionais.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/04-datas-regionais.png' | relative_url }}" alt="Pôster Relógio solar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 O formato 2026-12-24 é inequívoco para armazenamento computacional, mas muitos brasileiros preferem visualizar 24/12/2026. Quando uma ferramenta respeita a preferência e outra continua exibindo uma sequência diferente, a inconsistência gera atrito. A v1.19.44 revisou o tratamento regional para ampliar o uso da preferência de data e horário em diferentes áreas.
 

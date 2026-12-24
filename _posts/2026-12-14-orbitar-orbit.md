@@ -9,7 +9,7 @@ image: /assets/images/v017/orbit.svg
 image_alt: "A reconstrução do personagem, suas expressões e os balões de conversa."
 ---
 
-<figure class="editorial-figure"><img src="{{ '/assets/images/v017/orbit.svg' | relative_url }}" alt="A reconstrução do personagem, suas expressões e os balões de conversa." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
+<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/orbit.svg' | relative_url }}" alt="A reconstrução do personagem, suas expressões e os balões de conversa." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 O Orbit mudou de forma ao longo das séries 1.16 e 1.17. A primeira etapa incorporou conhecimento institucional sobre o aplicativo e adaptadores para provedores de inteligência artificial. A experiência evoluiu de uma janela de conversa para um personagem diretamente sobre a interface.
 

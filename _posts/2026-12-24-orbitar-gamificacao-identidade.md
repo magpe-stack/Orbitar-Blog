@@ -9,7 +9,7 @@ image: /assets/images/v019/11-gamificacao-identidade.png
 image_alt: "Avatar masculino 01 do próprio Orbitar"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/11-gamificacao-identidade.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/11-gamificacao-identidade.png' | relative_url }}" alt="Avatar masculino 01 do próprio Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/11-gamificacao-identidade.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/11-gamificacao-identidade.png' | relative_url }}" alt="Avatar masculino 01 do próprio Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 A primeira experiência em um jogo costuma envolver a escolha de um nome, uma identidade visual e a descoberta das regras. Depois dessa etapa, porém, não faz sentido obrigar o jogador a voltar a uma tela de configuração toda vez que deseja consultar seu progresso. A v1.19.52 modificou a navegação de entrada da gamificação do Orbitar.
 

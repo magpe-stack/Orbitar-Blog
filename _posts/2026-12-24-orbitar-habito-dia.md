@@ -9,7 +9,7 @@ image: /assets/images/v019/08-habito-dia.png
 image_alt: "Ciclos da vida, da sala Tempo da Galeria"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/08-habito-dia.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/08-habito-dia.png' | relative_url }}" alt="Ciclos da vida, da sala Tempo da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/08-habito-dia.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/08-habito-dia.png' | relative_url }}" alt="Ciclos da vida, da sala Tempo da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Nem todas as práticas acontecem ao amanhecer, depois do almoço ou no início da noite. Algumas surgem várias vezes ao longo do dia conforme as oportunidades. Um estudante pode revisar uma palavra quando espera um transporte; um pesquisador pode anotar uma referência quando a encontra. Definir obrigatoriamente uma meta e um horário para essas situações não representa bem o comportamento real.
 

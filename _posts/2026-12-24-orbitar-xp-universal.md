@@ -9,7 +9,7 @@ image: /assets/images/v019/20-xp-universal.png
 image_alt: "Medalha Despertar, artigo de conquista do acervo do Orbitar"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/20-xp-universal.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/20-xp-universal.png' | relative_url }}" alt="Medalha Despertar, artigo de conquista do acervo do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/20-xp-universal.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/20-xp-universal.png' | relative_url }}" alt="Medalha Despertar, artigo de conquista do acervo do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Concluir uma tarefa nem sempre significa passar vários minutos em execução. Às vezes, uma atividade consiste em confirmar presença, lembrar um compromisso, organizar uma ideia ou escrever uma reflexão. Embora sejam acontecimentos relevantes, o modelo original de XP temporal do Orbitar não recompensava aqueles que não possuíam duração elegível. A v1.19.71 amplia essa regra por meio de uma recompensa mínima de conclusão.
 

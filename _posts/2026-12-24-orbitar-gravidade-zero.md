@@ -9,7 +9,7 @@ image: /assets/images/v019/19-gravidade-zero.png
 image_alt: "Planeta anelado, do acervo cósmico do Orbitar"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/19-gravidade-zero.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/19-gravidade-zero.png' | relative_url }}" alt="Planeta anelado, do acervo cósmico do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/19-gravidade-zero.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/19-gravidade-zero.png' | relative_url }}" alt="Planeta anelado, do acervo cósmico do Orbitar" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Uma lista organiza pelo princípio da sequência: um item depois de outro. Essa estrutura é eficiente para leitura, mas pode tornar difícil enxergar muitas pendências sem rolar a página. E se fosse possível representar cada atividade como um pequeno corpo que ocupa uma região do espaço? A proposta Gravidade Zero surgiu como uma maneira visual de consultar as ações, sem substituir suas fichas.
 

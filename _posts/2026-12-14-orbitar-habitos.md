@@ -9,7 +9,7 @@ image: /assets/images/v017/habit.svg
 image_alt: "Horários múltiplos, confirmações simples e duração por sessão."
 ---
 
-<figure class="editorial-figure"><img src="{{ '/assets/images/v017/habit.svg' | relative_url }}" alt="Horários múltiplos, confirmações simples e duração por sessão." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
+<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/habit.svg' | relative_url }}" alt="Horários múltiplos, confirmações simples e duração por sessão." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 Nem todo hábito possui a mesma estrutura. Ler por vinte minutos é diferente de confirmar uma ação pontual. A reformulação de Habituar nas versões 1.18.26 a 1.18.31 procurou representar essa diferença sem multiplicar cadastros.
 

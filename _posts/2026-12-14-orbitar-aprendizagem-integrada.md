@@ -9,7 +9,7 @@ image: /assets/images/v018/xp.svg
 image_alt: "Um exemplo prático de integração entre ações, ferramentas e dados."
 ---
 
-<figure class="editorial-figure"><img src="{{ '/assets/images/v018/xp.svg' | relative_url }}" alt="Um exemplo prático de integração entre ações, ferramentas e dados." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
+<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v018/xp.svg' | relative_url }}" alt="Um exemplo prático de integração entre ações, ferramentas e dados." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 Aprender um idioma exige mais do que acumular materiais. É preciso criar oportunidades de prática, revisar o que foi aprendido e ajustar o percurso quando surgem dificuldades. O Orbitar oferece recursos que podem ser combinados em um método simples, sem exigir que todos sejam utilizados simultaneamente.
 

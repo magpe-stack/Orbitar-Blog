@@ -9,7 +9,7 @@ image: /assets/images/v018/tempo.svg
 image_alt: "Como interpretar duração, sobreposição e XP sem inflar resultados."
 ---
 
-<figure class="editorial-figure"><img src="{{ '/assets/images/v018/tempo.svg' | relative_url }}" alt="Como interpretar duração, sobreposição e XP sem inflar resultados." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
+<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v018/tempo.svg' | relative_url }}" alt="Como interpretar duração, sobreposição e XP sem inflar resultados." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 Quando uma pessoa estuda durante uma hora, pode estar cumprindo um hábito, executando uma tarefa e mantendo uma sessão de foco ao mesmo tempo. São três perspectivas sobre uma única hora. Somá-las indiscriminadamente produziria três horas fictícias. O Orbitar procura preservar o significado de cada registro sem multiplicar o tempo consolidado.
 

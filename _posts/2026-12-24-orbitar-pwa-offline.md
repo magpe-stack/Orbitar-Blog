@@ -9,7 +9,7 @@ image: /assets/images/v019/10-pwa-offline.png
 image_alt: "Mundo glacial, pôster da Galeria"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/10-pwa-offline.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/10-pwa-offline.png' | relative_url }}" alt="Mundo glacial, pôster da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/10-pwa-offline.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/10-pwa-offline.png' | relative_url }}" alt="Mundo glacial, pôster da Galeria" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Uma PWA — aplicação web progressiva — pode ser instalada no navegador e funcionar com determinados recursos locais. Mas estar instalada não é o mesmo que ter todos os arquivos necessários preparados para uma abertura offline. Quando a conexão cai e o aplicativo fica parado na imagem de abertura, a sensação é de que todos os registros ficaram inacessíveis.
 

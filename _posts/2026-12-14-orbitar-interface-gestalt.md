@@ -9,7 +9,7 @@ image: /assets/images/v018/acoes.svg
 image_alt: "A evolução visual das ações e a redução de atritos na rotina."
 ---
 
-<figure class="editorial-figure"><img src="{{ '/assets/images/v018/acoes.svg' | relative_url }}" alt="A evolução visual das ações e a redução de atritos na rotina." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
+<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v018/acoes.svg' | relative_url }}" alt="A evolução visual das ações e a redução de atritos na rotina." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 Um aplicativo de organização pode acabar criando mais trabalho se cada operação exigir descobrir onde estão seus controles. Nas versões 1.18.54 a 1.18.61, o Orbitar recebeu refinamentos de composição visual nas áreas de ação, buscando aproximar elementos relacionados e tornar mais previsível a leitura das telas.
 

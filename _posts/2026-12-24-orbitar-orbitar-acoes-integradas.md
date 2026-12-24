@@ -9,7 +9,7 @@ image: /assets/images/v019/14-orbitar-acoes-integradas.png
 image_alt: "Sistema planetário, pôster original do acervo"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/14-orbitar-acoes-integradas.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/14-orbitar-acoes-integradas.png' | relative_url }}" alt="Sistema planetário, pôster original do acervo" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/14-orbitar-acoes-integradas.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/14-orbitar-acoes-integradas.png' | relative_url }}" alt="Sistema planetário, pôster original do acervo" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Orbitar é a ação que reúne as demais em uma perspectiva comum. Fazer possui tarefas, Habituar controla práticas, Focar registra concentração, Agendar organiza compromissos, Lançar acolhe acontecimentos, Capturar guarda ideias e Avaliar reúne revisões. A visão Orbitar permite consultar essas diferentes origens sem abrir cada uma das páginas separadamente.
 

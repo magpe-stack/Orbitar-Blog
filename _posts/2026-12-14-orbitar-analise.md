@@ -9,7 +9,7 @@ image: /assets/images/v017/chart.svg
 image_alt: "Comparações temporais ajudam a interpretar padrões sem transformar números em julgamentos."
 ---
 
-<figure class="editorial-figure"><img src="{{ '/assets/images/v017/chart.svg' | relative_url }}" alt="Comparações temporais ajudam a interpretar padrões sem transformar números em julgamentos." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
+<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/chart.svg' | relative_url }}" alt="Comparações temporais ajudam a interpretar padrões sem transformar números em julgamentos." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 A série 1.18 ampliou a análise de dedicação nas páginas de Dados. Meu Dia reúne a distribuição temporal e a evolução diária; Panorama, Evolução, Descobertas e Relatórios oferecem perspectivas complementares.
 

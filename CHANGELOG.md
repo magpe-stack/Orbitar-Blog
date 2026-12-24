@@ -48,3 +48,10 @@ Publicações v1.3.0–v1.3.2 incluídas; metadados padronizados e listagem por 
 - Imagens ampliáveis nos novos artigos e miniaturas das publicações com capa na página inicial.
 - Preservados os 38 artigos anteriores, os temas e a estrutura de publicação.
 - Validação estrutural local de arquivos, imagens, metadados e caminhos; compilação Jekyll e publicação remota pendentes.
+ 
+## v0.1.10 — 2026-12-24
+- Menu Atualizações em todas as páginas, com janela tematizada, minimizar/restaurar, nova verificação e atualização quando uma versão mais recente estiver publicada.
+- Consulta à versão do próprio blog em `version.json`, gerada pelo Jekyll a partir de `blog_version`; comparação numérica e mensagem de falha de conexão.
+- Capas e fotografias contidas nas colunas; altura uniforme das miniaturas, proporção original preservada e margens responsivas.
+- Imagens de capa dos artigos limitadas em altura, sem alterar ou reduzir os infográficos e prints de conteúdo; 58 artigos preservados.
+- Versões nos URLs de CSS e JavaScript para evitar reaproveitamento de estilos desatualizados.

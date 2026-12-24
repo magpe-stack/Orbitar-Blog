@@ -9,7 +9,7 @@ image: /assets/images/v019/02-tempo-real.png
 image_alt: "Pôster Ampulheta cósmica"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/02-tempo-real.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/02-tempo-real.png' | relative_url }}" alt="Pôster Ampulheta cósmica" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/02-tempo-real.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/02-tempo-real.png' | relative_url }}" alt="Pôster Ampulheta cósmica" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Quantos minutos você gastou lendo um texto? A pergunta parece simples quando o trabalho termina, mas frequentemente obriga a interromper a atividade para fazer uma conta. Pior: uma previsão de 40 minutos pode parecer um resultado mesmo quando o trabalho não aconteceu. Entre as versões 1.19.40 e 1.19.41, o Orbitar passou a privilegiar informações que a pessoa consegue observar: **data, hora de início e data, hora de término**.
 

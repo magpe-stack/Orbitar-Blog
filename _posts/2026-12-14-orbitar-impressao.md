@@ -9,7 +9,7 @@ image: /assets/images/v017/print.svg
 image_alt: "Impressão A4, PDF e documentação da trajetória pessoal."
 ---
 
-<figure class="editorial-figure"><img src="{{ '/assets/images/v017/print.svg' | relative_url }}" alt="Impressão A4, PDF e documentação da trajetória pessoal." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
+<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/print.svg' | relative_url }}" alt="Impressão A4, PDF e documentação da trajetória pessoal." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 A partir da versão 1.18.38, as páginas de relatórios do menu Dados receberam um controle de impressão. O recurso utiliza a interface nativa do navegador, que também permite salvar em PDF quando essa opção está disponível.
 

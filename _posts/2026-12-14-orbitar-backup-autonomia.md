@@ -9,7 +9,7 @@ image: /assets/images/v018/backup.svg
 image_alt: "Backups, atualizações e cuidados para preservar a própria história."
 ---
 
-<figure class="editorial-figure"><img src="{{ '/assets/images/v018/backup.svg' | relative_url }}" alt="Backups, atualizações e cuidados para preservar a própria história." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
+<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v018/backup.svg' | relative_url }}" alt="Backups, atualizações e cuidados para preservar a própria história." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 Uma rotina de organização produz algo que não pode ser reconstruído apenas reinstalando o aplicativo: a história das atividades realizadas. O Orbitar utiliza armazenamento local e oferece mecanismos de exportação e recuperação. A documentação recente reforça a importância de preservar esses registros antes de operações que possam afetá-los.
 

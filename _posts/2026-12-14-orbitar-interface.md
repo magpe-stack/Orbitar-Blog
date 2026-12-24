@@ -9,7 +9,7 @@ image: /assets/images/v017/theme.svg
 image_alt: "O refinamento cotidiano conecta aparência, persistência e navegação."
 ---
 
-<figure class="editorial-figure"><img src="{{ '/assets/images/v017/theme.svg' | relative_url }}" alt="O refinamento cotidiano conecta aparência, persistência e navegação." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
+<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/theme.svg' | relative_url }}" alt="O refinamento cotidiano conecta aparência, persistência e navegação." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 A evolução recente do Orbitar não se resume a grandes funcionalidades. Pequenos ajustes na interface ajudam a tornar o aplicativo mais previsível. Os oito temas em modos claro e escuro continuam orientando a aparência, inclusive a nova tonalidade do total consolidado.
 

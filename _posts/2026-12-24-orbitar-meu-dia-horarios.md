@@ -9,7 +9,7 @@ image: /assets/images/v019/13-meu-dia-horarios.png
 image_alt: "Tempo fragmentado, pôster da sala Tempo"
 ---
 
-<figure class="editorial-figure"><a href="{{ '/assets/images/v019/13-meu-dia-horarios.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/13-meu-dia-horarios.png' | relative_url }}" alt="Tempo fragmentado, pôster da sala Tempo" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
+<figure class="editorial-figure article-cover"><a href="{{ '/assets/images/v019/13-meu-dia-horarios.png' | relative_url }}" title="Ampliar imagem"><img src="{{ '/assets/images/v019/13-meu-dia-horarios.png' | relative_url }}" alt="Tempo fragmentado, pôster da sala Tempo" loading="lazy"></a><figcaption>Imagem artística ou recurso visual do acervo original do Orbitar. Não é uma captura da interface.</figcaption></figure>
 
 Uma lista de atividades concluídas informa o que ocorreu. Uma lista cronológica acrescenta outra dimensão: quando ocorreu. Essa informação permite compreender sequências, identificar o contexto de determinadas tarefas e perceber como o dia se desenvolveu. No Orbitar, Dados → Meu Dia já reunia registros e totais de tempo, mas algumas ações sem cronômetro apareciam sem horário.
 

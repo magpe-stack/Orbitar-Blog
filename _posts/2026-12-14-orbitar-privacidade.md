@@ -9,7 +9,7 @@ image: /assets/images/v017/lock.svg
 image_alt: "Cofre de credenciais, consentimento e limites da proteção local."
 ---
 
-<figure class="editorial-figure"><img src="{{ '/assets/images/v017/lock.svg' | relative_url }}" alt="Cofre de credenciais, consentimento e limites da proteção local." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
+<figure class="editorial-figure article-cover"><img src="{{ '/assets/images/v017/lock.svg' | relative_url }}" alt="Cofre de credenciais, consentimento e limites da proteção local." loading="lazy"><figcaption>Ilustração editorial conceitual; não é captura de tela.</figcaption></figure>
 
 A evolução do Orbit exigiu uma atenção especial às credenciais e aos dados pessoais. A série 1.18 introduziu um cofre para as chaves dos provedores, com criptografia AES-256-GCM e derivação de chave PBKDF2-SHA256. A senha mestra não é gravada como preferência persistente.
 
